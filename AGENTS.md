@@ -70,7 +70,7 @@ Phạm vi: Homebrew (`brew outdated`), runtime mise (`mise outdated`), plugin Ne
 - Đọc release notes và breaking changes của bản mới ở nguồn chính thức, nhất là bản major. Không dựa vào trí nhớ về phiên bản.
 - Mỗi PR một nhóm (brew, plugin nvim, runtime mise...). PR ghi bảng *cũ → mới* và đã kiểm gì.
 - Sau nâng cấp, kiểm những thứ hay hỏng:
-  - Python đổi bản minor: `debugpy` của Mason hỏng, cài lại bằng `:MasonInstall --force debugpy`.
+  - Python đổi bản minor: gói Mason cài bằng pip (`debugpy`, `clang-format`) hỏng, cài lại bằng `:MasonInstall --force debugpy clang-format`.
   - Node đổi bản: npm global gắn với từng bản node nên biến mất; so `npm ls -g --depth=0` của bản cũ với bản mới rồi cài lại.
   - Neovim: `:checkhealth vim.deprecated` phải sạch.
 - `config/mise/config.toml` dùng `latest` hoặc chọn theo major (vd. `temurin-21`) để `mise upgrade` tự lên bản vá. Plugin Neovim ghim bằng lockfile, không ghim ở nơi khác.

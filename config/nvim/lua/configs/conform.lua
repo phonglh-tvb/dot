@@ -6,6 +6,7 @@ local options = {
   formatters_by_ft = {
     lua = { "stylua" },
     c = { "clang-format" },
+    cpp = { "clang-format" },
     python = { "ruff_format" },
     go = { "goimports", "gofumpt" },
     javascript = prettier,
