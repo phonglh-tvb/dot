@@ -79,7 +79,7 @@ check_apt() {
   local pkg
   while IFS= read -r pkg; do
     # shellcheck disable=SC2016 # ${Status} là cú pháp của dpkg-query, không phải biến shell
-    dpkg-query -W -f='${Status}' "$pkg" 2>/dev/null | grep -q 'install ok installed' || echo "$pkg"
+    grep -q 'install ok installed' < <(dpkg-query -W -f='${Status}' "$pkg" 2>/dev/null) || echo "$pkg"
   done <"$tmp/a_decl" >"$tmp/a_missing"
 
   report "Gói apt khai báo mà chưa cài" "$tmp/a_missing" './install.sh apt'
