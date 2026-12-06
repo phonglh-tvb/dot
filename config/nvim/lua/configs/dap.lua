@@ -1,5 +1,15 @@
--- Rust: rustaceanvim tự cấu hình codelldb; Java: nvim-jdtls (configs/jdtls.lua)
+-- Rust: rustaceanvim tự dựng cấu hình debug, dùng chung adapter codelldb bên dưới; Java: nvim-jdtls (configs/jdtls.lua)
 local M = {}
+
+-- Chọn file chạy được dưới thư mục làm việc. Bỏ .git (hook mẫu có quyền chạy), CMakeFiles (chương trình CMake
+-- tự build để dò trình biên dịch) và .dSYM (thông tin debug macOS tách riêng khỏi file chạy)
+local function pick_executable()
+  return require("dap.utils").pick_file {
+    filter = function(path)
+      return not (path:find "/%.git/" or path:find "/CMakeFiles/" or path:find "%.dSYM/")
+    end,
+  }
+end
 
 local function csproj_root()
   return vim.fs.root(0, function(name)
@@ -39,6 +49,44 @@ function M.setup()
 
   require("dap-go").setup()
   require("dap-python").setup(vim.fn.stdpath "data" .. "/mason/packages/debugpy/venv/bin/python")
+
+  -- C/C++ qua codelldb (mason). Adapter giống hệt bản rustaceanvim tự dựng khi thấy codelldb trong PATH;
+  -- rustaceanvim chỉ đặt dap.adapters.codelldb khi chưa có ai đặt, nên Rust dùng chung bản này.
+  dap.adapters.codelldb = {
+    type = "server",
+    host = "127.0.0.1",
+    port = "${port}",
+    executable = { command = "codelldb", args = { "--port", "${port}" } },
+  }
+
+  -- Không build hộ: C/C++ có quá nhiều hệ build (make, CMake, lệnh tay). Build với -g rồi chọn file chạy.
+  local c_configs = {
+    {
+      type = "codelldb",
+      request = "launch",
+      name = "C/C++: launch",
+      program = pick_executable,
+      cwd = "${workspaceFolder}",
+    },
+    {
+      type = "codelldb",
+      request = "launch",
+      name = "C/C++: launch with arguments",
+      program = pick_executable,
+      args = function()
+        return require("dap.utils").splitstr(vim.fn.input "Arguments: ")
+      end,
+      cwd = "${workspaceFolder}",
+    },
+    {
+      type = "codelldb",
+      request = "attach",
+      name = "C/C++: attach to process",
+      pid = require("dap.utils").pick_process,
+    },
+  }
+  dap.configurations.c = c_configs
+  dap.configurations.cpp = c_configs
 
   -- JS / TS / Chrome qua js-debug-adapter (mason)
   for _, type in ipairs { "pwa-node", "pwa-chrome" } do
