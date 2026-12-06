@@ -35,6 +35,12 @@ README.md                cách dùng: phím tắt và quy trình làm việc
 - Hai file là định nghĩa trọn vẹn vì nvim-lspconfig không có: `after/lsp/roslyn.lua` (nvim-lspconfig chỉ có `roslyn_ls`, không hỗ trợ Razor; server do roslyn.nvim tự bật, không qua `vim.lsp.enable`) và `after/lsp/odoo_ls.lua`.
 - Sửa `after/lsp/` xong, cách chắc nhất để biết không đổi hành vi: dump `vim.lsp.config[<tên>]` của mọi server ra file trước và sau rồi `diff` (xem bảng Kiểm chứng trong [AGENTS.md](../AGENTS.md)).
 
+## C / C++
+
+- LSP là `clangd` (Mason). Nó đọc `compile_commands.json` ở gốc dự án hoặc trong `build/`, hoặc `compile_flags.txt`; clangd của Mason tự tìm SDK macOS nên header hệ thống không cần cấu hình thêm. Format bằng `clang-format` (Mason) qua conform cho cả `c` lẫn `cpp`.
+- Debug bằng `codelldb` (Mason) qua nvim-dap; adapter khai ở `lua/configs/dap.lua`, giống hệt bản rustaceanvim tự dựng. rustaceanvim chỉ đặt `dap.adapters.codelldb` khi chưa có ai đặt, nên Rust dùng chung adapter này. Bộ chọn file chạy được bỏ qua `.git/` (hook mẫu có quyền chạy), `CMakeFiles/` và `*.dSYM/`.
+- Repo không cài CMake, Ninja hay LSP cho `CMakeLists.txt` để máy nhẹ.
+
 ## C# / .NET
 
 - LSP là `roslyn.nvim` (có Razor, tức `.cshtml` và `.razor`; `roslyn_ls` của nvim-lspconfig thì không). Ba công cụ cài bằng `mise install` chứ không qua Mason, vì Mason đang giữ `roslyn-language-server` cũ hơn mức roslyn.nvim yêu cầu và `netcoredbg` chỉ có bản x86_64 (macOS arm64 phải chạy qua Rosetta). Debug: `netcoredbg` qua nvim-dap, cấu hình "C#: build and launch" tự `dotnet build` rồi chạy dll của project.

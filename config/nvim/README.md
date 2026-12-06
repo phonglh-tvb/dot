@@ -89,7 +89,7 @@ Mọi lệnh chép đi thẳng vào clipboard hệ thống; vùng vừa yank nh�
 
 ## Debug
 
-Dùng chung cho mọi ngôn ngữ có cấu hình nvim-dap (Go, Python, JS/TS, C#; Rust và Java do rustaceanvim và nvim-jdtls tự cấu hình).
+Dùng chung cho mọi ngôn ngữ có cấu hình nvim-dap (Go, Python, JS/TS, C/C++, C#; Rust và Java do rustaceanvim và nvim-jdtls tự cấu hình).
 
 | Phím | Việc |
 |---|---|
@@ -99,6 +99,17 @@ Dùng chung cho mọi ngôn ngữ có cấu hình nvim-dap (Go, Python, JS/TS, C
 | `Space de` | Xem giá trị biểu thức dưới con trỏ hoặc vùng chọn |
 | `Space du` / `Space dr` | Bật/tắt giao diện debug / REPL |
 | `Space dl` / `Space dt` | Chạy lại lần debug trước / dừng debug |
+
+## C / C++
+
+clangd lo completion, báo lỗi và nhảy tới định nghĩa, nhưng cần cờ biên dịch của từng file mới tìm được header của dự án; thiếu thì `#include "util.hpp"` báo `file not found`.
+
+- **Dự án CMake.** `cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DCMAKE_EXPORT_COMPILE_COMMANDS=ON` rồi `cmake --build build`. clangd tự tìm `build/compile_commands.json`, không cần symlink. Repo không cài CMake để máy nhẹ: cần thì `brew install cmake`.
+- **Dự án khác.** Ghi cờ biên dịch vào `compile_flags.txt` ở gốc dự án, mỗi dòng một cờ, ví dụ `-std=c++20` và `-Iinclude`.
+
+`Space fm` format C và C++ bằng clang-format, theo file `.clang-format` của dự án. Tạo file đó từ một kiểu có sẵn bằng `:!clang-format -style=llvm -dump-config > .clang-format` (gõ trong nvim, vì clang-format của Mason chỉ có trong `PATH` của nvim).
+
+**Debug.** Build kèm thông tin debug (`-g`, hoặc `CMAKE_BUILD_TYPE=Debug` như trên). `Space dc` rồi chọn "C/C++: launch" để chọn file chạy được dưới thư mục làm việc, "C/C++: launch with arguments" để nhập thêm tham số, hoặc "C/C++: attach to process". Cấu hình debug không tự build trước.
 
 ## C# / .NET
 
@@ -128,4 +139,5 @@ Dự án cần các package scaffold liệt kê trong [docs/neovim.md](../../doc
 
 - Cập nhật plugin: `:lua vim.pack.update()`, xem thay đổi, `:write` để chấp nhận, rồi commit `nvim-pack-lock.json` qua PR.
 - LSP, formatter, debug adapter của các ngôn ngữ khác do Mason quản lý (`:Mason`, danh sách ở `lua/configs/tools.lua`). Công cụ C# do mise quản lý: `mise upgrade --no-prune`.
+- Trình biên dịch C/C++ không qua Mason: macOS dùng Xcode Command Line Tools (`xcode-select --install`), Linux dùng `build-essential` trong `Aptfile`.
 - Sau khi nâng cấp Neovim hay plugin: `:checkhealth vim.deprecated` phải sạch.
