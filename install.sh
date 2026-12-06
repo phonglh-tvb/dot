@@ -105,7 +105,7 @@ step_lima() {
   have docker || die "chưa có docker (CLI); chạy './install.sh brew' trước"
 
   # VM đã có thì không đụng tới: tạo lại hay khởi động lại VM kéo theo mọi container
-  if limactl list --quiet | grep -qx dev; then
+  if grep -qx dev < <(limactl list --quiet); then
     echo "VM dev đã có, giữ nguyên ($(limactl list dev --format '{{.Status}}')); đổi cấu hình thì sửa lima/dev.yaml rồi limactl edit dev"
   else
     limactl start --name=dev --tty=false "$DIR/lima/dev.yaml"
