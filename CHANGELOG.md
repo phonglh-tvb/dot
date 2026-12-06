@@ -4,6 +4,12 @@ Những thay đổi đáng kể của repo, mới nhất ở trên. Repo không 
 
 Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
+## 2026-12-06
+
+### Đổi
+
+- Linux không còn cài `usql`. Tap của nó không có bottle nên Linuxbrew phải build từ source, chậm và tốn đĩa. macOS không đổi. [#37]
+
 ## 2026-11-21
 
 ### Bỏ
@@ -147,6 +153,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
 - Tên người dùng git. [1434707]
 
+[#37]: https://github.com/phonglh-tvb/dot/pull/37
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34
 [#33]: https://github.com/phonglh-tvb/dot/pull/33
