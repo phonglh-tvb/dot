@@ -4,7 +4,7 @@
 
 # Homebrew 7 từ chối tải formula của tap bên thứ ba chưa được tin (máy mới chưa chạy `brew trust`).
 # Chỉ tin đúng từng formula bên dưới (`trusted: true`), không tin cả tap.
-tap "xo/xo"
+tap "xo/xo" if OS.mac?
 
 # shell, editor, git
 brew "actionlint"
@@ -71,7 +71,7 @@ brew "hurl"
 brew "mycli"
 brew "oha"
 brew "pgcli"
-brew "xo/xo/usql", trusted: true
+brew "xo/xo/usql", trusted: true if OS.mac? # tap không có bottle: Linux phải build từ source, CI hết đĩa
 brew "websocat"
 brew "xh"
 

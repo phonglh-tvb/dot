@@ -10,6 +10,10 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
 - Debug C và C++ trong Neovim qua codelldb: build kèm `-g`, `Space dc` rồi chọn file chạy được (có thể nhập thêm tham số) hoặc process để attach. `Space fm` format C++ bằng clang-format như C, file C++ có parser Tree-sitter. Cách để clangd tìm cờ biên dịch của dự án ở [config/nvim/README.md](config/nvim/README.md#c--c). [#36]
 
+### Đổi
+
+- Linux không còn cài `usql`. Tap của nó không có bottle nên Linuxbrew phải build từ source, chậm và tốn đĩa. macOS không đổi. [#37]
+
 ## 2026-11-21
 
 ### Bỏ
@@ -153,6 +157,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
 - Tên người dùng git. [1434707]
 
+[#37]: https://github.com/phonglh-tvb/dot/pull/37
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34
