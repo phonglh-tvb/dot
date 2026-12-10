@@ -6,7 +6,7 @@ Shell tương tác chính là fish (`config/fish`). Zsh vẫn có cấu hình t�
 
 Những chỗ gắn với macOS trong fish, tmux và git đã có nhánh cho Linux, xem [linux.md](linux.md).
 
-Khi mở phiên fish tương tác, Fastfetch tự chạy nếu đã cài. [Cấu hình Fastfetch](../config/fastfetch/config.jsonc) dùng logo nhỏ của hệ điều hành. Tám dòng hiển thị OS, host, kernel, CPU, RAM, ổ đĩa gốc, shell và terminal. Bố cục dựa trên [mẫu rxfetch tối giản trên Reddit](https://www.reddit.com/r/fastfetch/comments/1ptq2w0/minimal_fastfetch_config_inspired_by_rxfetch/).
+Khi mở phiên fish tương tác, Fastfetch tự chạy nếu đã cài. [Cấu hình Fastfetch](../config/fastfetch/config.jsonc) dùng logo nhỏ của hệ điều hành. Tám dòng hiển thị OS, host, kernel, CPU, RAM, ổ đĩa gốc, shell và terminal. Nhãn dùng chữ và được đệm tới tám ký tự để vạch phân cách và giá trị thẳng cột. Bố cục dựa trên [mẫu rxfetch tối giản trên Reddit](https://www.reddit.com/r/fastfetch/comments/1ptq2w0/minimal_fastfetch_config_inspired_by_rxfetch/).
 
 ### Hàm fish
 
