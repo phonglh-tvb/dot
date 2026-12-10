@@ -10,6 +10,10 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
 - Mở phiên fish tương tác sẽ tự hiện Fastfetch với logo nhỏ và tám dòng thông tin hệ thống. [#38]
 
+### Sửa
+
+- Vạch phân cách và giá trị Fastfetch thẳng cột ở cả tám dòng. Giao diện dùng nhãn chữ và màu Rosé Pine dịu hơn. [#39]
+
 ## 2026-12-06
 
 ### Thêm
@@ -165,6 +169,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
 [#37]: https://github.com/phonglh-tvb/dot/pull/37
 [#38]: https://github.com/phonglh-tvb/dot/pull/38
+[#39]: https://github.com/phonglh-tvb/dot/pull/39
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34
