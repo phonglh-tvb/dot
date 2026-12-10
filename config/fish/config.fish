@@ -1,4 +1,5 @@
 if status is-interactive
+    command -q fastfetch; and command fastfetch
 end
 
 function fish_prompt
