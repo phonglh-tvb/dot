@@ -3,71 +3,61 @@
   "logo": {
     "type": "small",
     "padding": {
-      "left": 1,
-      "right": 3
+      "right": 2
     },
     "color": {
-      "1": "#9ccfd8",
-      "2": "#f6c177",
-      "3": "#ebbcba",
-      "4": "#eb6f92",
-      "5": "#c4a7e7",
-      "6": "#9ccfd8"
+      "1": "#908caa",
+      "2": "#908caa",
+      "3": "#908caa",
+      "4": "#908caa",
+      "5": "#908caa",
+      "6": "#908caa"
     }
   },
   "display": {
-    "separator": " │ ",
+    "separator": " \u2502 ",
     "color": {
-      "separator": "#908caa"
-    },
-    "key": {
-      "width": 12
+      "separator": "#908caa",
+      "keys": "#c4a7e7"
     }
   },
   "modules": [
     {
       "type": "os",
-      "key": "󰍹  OS",
-      "keyColor": "#ebbcba"
+      "key": "OS      ",
+      "format": "{name} {version}"
     },
     {
       "type": "host",
-      "key": "  Host",
-      "keyColor": "#c4a7e7"
+      "key": "Host    "
     },
     {
       "type": "kernel",
-      "key": "󰌽  Kernel",
-      "keyColor": "#c4a7e7"
+      "key": "Kernel  "
     },
     {
       "type": "cpu",
-      "key": "  CPU",
-      "keyColor": "#9ccfd8",
+      "key": "CPU     ",
       "format": "{name}"
     },
     {
       "type": "memory",
-      "key": "󰍛  RAM",
-      "keyColor": "#9ccfd8",
+      "key": "RAM     ",
       "format": "{used} / {total}"
     },
     {
       "type": "disk",
-      "key": "  Disk",
-      "keyColor": "#f6c177",
+      "key": "Disk    ",
       "folders": "/",
       "format": "{size-free} free / {size-total}"
     },
     {
       "type": "shell",
-      "key": "󰞷  Shell",
-      "keyColor": "#c4a7e7"
+      "key": "Shell   "
     },
     {
       "type": "terminal",
-      "key": "  Terminal",
-      "keyColor": "#ebbcba"
+      "key": "Terminal"
     }
   ]
 }
