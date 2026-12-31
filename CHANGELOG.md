@@ -4,6 +4,12 @@ Những thay đổi đáng kể của repo, mới nhất ở trên. Repo không 
 
 Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
+## 2027-01-01
+
+### Đổi
+
+- Thanh trạng thái tmux dễ nhìn hơn sau lần đưa về mặc định: `[tên phiên]` và cửa sổ hiện tại tím đậm, cửa sổ khác mờ, ngày giờ phân tầng, viền pane đang chọn màu tím; bỏ các cờ `*` `-` `#` và khối trắng đảo màu. Vẫn không có mã hex hay Nerd Font, chỉ dùng tên màu ANSI nên theo được bảng màu sáng / tối của terminal. [#44]
+
 ## 2026-12-31
 
 ### Đổi
@@ -187,6 +193,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 [#41]: https://github.com/phonglh-tvb/dot/pull/41
 [#42]: https://github.com/phonglh-tvb/dot/pull/42
 [#43]: https://github.com/phonglh-tvb/dot/pull/43
+[#44]: https://github.com/phonglh-tvb/dot/pull/44
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34

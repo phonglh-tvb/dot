@@ -41,7 +41,7 @@ mise ls node          # các bản đã cài
 ## tmux
 
 Prefix là `C-f`; `C-f C-f` gửi `C-f` thật xuống ứng dụng. Cấu hình ở
-[config/tmux/tmux.conf](../config/tmux/tmux.conf). Giao diện gần như mặc định của tmux và không có mã màu cố định nào (chữ, nền lấy từ terminal), nên tự theo bảng màu sáng / tối của terminal; thanh trạng thái chỉ có tên phiên, cửa sổ, ngày giờ.
+[config/tmux/tmux.conf](../config/tmux/tmux.conf). Giao diện gọn, không có mã màu hex nào mà chỉ dùng tên màu ANSI và màu mặc định của terminal, nên tự theo bảng màu sáng / tối của terminal. Thanh trạng thái có `[tên phiên]` (đổi màu khi đang gõ prefix hoặc ở copy mode), danh sách cửa sổ (hiện tại tím đậm, có hoạt động thì xanh lá, có chuông thì đỏ), ngày giờ.
 
 | Phím | Làm gì |
 |---|---|
