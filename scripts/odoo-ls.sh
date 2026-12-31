@@ -11,25 +11,25 @@
 
 set -euo pipefail
 
-VERSION="1.6.1"
-TYPESHED_SHA="c6624253966ab66551d908e48fceae4f1d36b6e9f54a2631a9e55ffd1028af03"
+VERSION="1.6.2"
+TYPESHED_SHA="5663999aad033c50c032ae933e3d44ca165191dcefac548472f3ad772d271197"
 
 case "$(uname -s)-$(uname -m)" in
   Darwin-arm64)
     PLATFORM="darwin-aarch64"
-    SHA="56391cb362d12c7e9b8f7a0518826e94e651b4a8cea92bac542ae0ae16f2e324"
+    SHA="3ca40c7ea2fee89d0d0f227ae1f9a0e959185a25f151216c73e9ebbc8d195d46"
     ;;
   Darwin-x86_64)
     PLATFORM="darwin-x86_64"
-    SHA="3f9bcd363344c3689b62245a23ddce31564aabd0de6a26b69139819d2c4fed74"
+    SHA="aac270be8637bdeaf5d3404f6a9a22394232047763ca8d237670a3623df14613"
     ;;
   Linux-aarch64 | Linux-arm64)
     PLATFORM="linux-aarch64"
-    SHA="c3c50ba37e4513806a95147c31761979a956171b961ded807b01145a13282055"
+    SHA="a8dce03bad3fced7df581755aa242784dc1f94826b54a7afaa2e41afb13bf6a3"
     ;;
   Linux-x86_64)
     PLATFORM="linux-x86_64"
-    SHA="c271fc098a114e3b64a6f66aa2d48d879724ca0d629d47536c323d710eef8969"
+    SHA="e30e34fb5da6c34417d8eeedcfc219693c7d7758e082ab53adfd9b0782a30a35"
     ;;
   *)
     echo "lỗi: chưa có bản OdooLS cho $(uname -s) $(uname -m)" >&2
