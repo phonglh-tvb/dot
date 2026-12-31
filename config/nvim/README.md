@@ -7,7 +7,7 @@ Phím leader là `Space`. Bảng dưới đây khớp với `lua/mappings.lua` v
 ## Bắt đầu
 
 - Mở nvim trong thư mục dự án (`cd <dự án> && nvim`): LSP tìm gốc dự án từ file đang mở.
-- Quên phím: nhấn `Space` rồi chờ, which-key hiện các phím tiếp theo. `Space wK` liệt kê mọi phím, `Space ch` mở bảng tra của NvChad.
+- Quên phím: nhấn `Space` rồi chờ, which-key hiện các phím tiếp theo. `Space wK` liệt kê mọi phím.
 - `;` thay cho `:` (vào chế độ lệnh), `jk` thoát insert mode, `Ctrl-s` lưu file.
 
 ## Tìm và mở file
@@ -18,7 +18,7 @@ Phím leader là `Space`. Bảng dưới đây khớp với `lua/mappings.lua` v
 | `Space ff` | Tìm file theo tên (`Space fa` tìm cả file ẩn và file bị ignore) |
 | `Space fw` | Tìm chữ trong toàn dự án (live grep) |
 | `Space fo` / `Space fb` | File mở gần đây / các buffer đang mở |
-| `Tab` / `Shift-Tab` / `Space x` | Sang buffer sau / buffer trước / đóng buffer |
+| `Tab` / `Shift-Tab` / `Space x` | Sang buffer sau / buffer trước / đóng buffer (cửa sổ giữ nguyên; buffer có thay đổi chưa lưu thì giữ lại và báo) |
 | `Ctrl-h/j/k/l` | Chuyển qua lại giữa các cửa sổ chia |
 
 ## Viết code (LSP)
@@ -80,12 +80,16 @@ Mọi lệnh chép đi thẳng vào clipboard hệ thống; vùng vừa yank nh�
 | `Space gl` | Chép link GitHub của dòng (xem Đọc code) |
 | `Ctrl-c` | Chép cả file |
 
-## Terminal trong nvim
+## Giao diện và terminal
 
 | Phím | Việc |
 |---|---|
-| `Alt-h` / `Alt-v` / `Alt-i` | Bật/tắt terminal nằm ngang / nằm dọc / nổi giữa màn hình |
+| `Space h` / `Space v` | Mở terminal mới chia ngang / chia dọc |
+| `Alt-h` / `Alt-v` / `Alt-i` | Bật/tắt terminal nằm ngang / nằm dọc / nổi giữa màn hình; tắt là ẩn, shell và lịch sử còn nguyên cho lần bật sau |
 | `Ctrl-x` | Thoát terminal mode để di chuyển như buffer thường |
+| `Space th` | Chọn colorscheme (Telescope, có xem trước) |
+
+Nền sáng hay tối theo terminal (iTerm sáng thì nvim dùng Rose Pine Dawn). Đổi tay: `:set background=light` hoặc `dark`.
 
 ## Debug
 

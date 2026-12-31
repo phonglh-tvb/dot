@@ -25,9 +25,18 @@ local servers = {
   "marksman",
 }
 
-require("nvchad.lsp").diagnostic_config()
+-- Biểu tượng trong cột dấu, chữ lỗi cuối dòng (không kèm ký hiệu thừa) và viền của cửa sổ nổi
+local severity = vim.diagnostic.severity
+vim.diagnostic.config {
+  virtual_text = { prefix = "" },
+  signs = {
+    text = { [severity.ERROR] = "󰅙", [severity.WARN] = "", [severity.INFO] = "󰋼", [severity.HINT] = "󰌵" },
+  },
+  underline = true,
+  float = { border = "single" },
+}
 
--- Giữ hành vi NvChad: tắt semantic tokens để màu do treesitter / base46 quyết định
+-- Tắt semantic tokens để màu do treesitter quyết định
 vim.lsp.config("*", {
   on_init = function(client)
     client.server_capabilities.semanticTokensProvider = nil
@@ -71,10 +80,10 @@ vim.api.nvim_create_autocmd("LspAttach", {
       client.server_capabilities.hoverProvider = false
     end
 
-    -- Màu do colorify của nvchad/ui lo (hex, tailwind); tắt bản gốc để không hiện đôi
+    -- Màu (hex, tailwind) do nvim-highlight-colors lo (configs/reading.lua); tắt bản gốc để không hiện đôi
     vim.lsp.document_color.enable(false, { bufnr = buf })
 
-    -- Phím tắt như NvChad (gra / grr / grn / gri / grt / K / gO đã có sẵn trong Neovim)
+    -- Phím tắt (gra / grr / grn / gri / grt / K / gO đã có sẵn trong Neovim)
     local function map(lhs, rhs, desc)
       vim.keymap.set("n", lhs, rhs, { buf = buf, desc = "LSP " .. desc })
     end
@@ -87,6 +96,6 @@ vim.api.nvim_create_autocmd("LspAttach", {
       print(vim.inspect(vim.lsp.buf.list_workspace_folders()))
     end, "List workspace folders")
     map("<leader>D", vim.lsp.buf.type_definition, "Go to type definition")
-    map("<leader>ra", require "nvchad.lsp.renamer", "NvRenamer")
+    map("<leader>ra", vim.lsp.buf.rename, "Rename")
   end,
 })
