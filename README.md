@@ -34,6 +34,7 @@ Còn vài việc phải làm tay vì cần mật khẩu / đăng nhập (script 
 | [docs/neovim.md](docs/neovim.md) | Neovim được dựng thế nào: plugin, công cụ, C#, Odoo. Cách dùng hằng ngày (phím tắt) ở [config/nvim/README.md](config/nvim/README.md) |
 | [docs/docker.md](docs/docker.md) | Docker trong VM Lima, database dev, dọn Docker |
 | [docs/shell.md](docs/shell.md) | fish, zsh tối thiểu, bảng phím tmux, SSH |
+| [docs/bookmarks.md](docs/bookmarks.md) | quản lý bookmark kỹ thuật bằng `scripts/bookmarks.sh`: file Markdown, thêm, tìm, nhập từ trình duyệt, xuất HTML |
 | [docs/git.md](docs/git.md) | bố cục cấu hình git, bảng alias, commit message bằng `cz`, diff và merge |
 | [docs/linux.md](docs/linux.md) | cài trên Debian, Ubuntu, Pop!_OS khác macOS ở đâu |
 | [docs/secrets.md](docs/secrets.md) | giữ secret ngoài repo: 1Password, sops + age, gitleaks |
@@ -58,6 +59,7 @@ scripts/secrets.sh kiểm tra / quản lý secret (1Password, sops + age)
 scripts/drift.sh   so máy với khai báo: cài mà chưa khai báo, khai báo mà chưa cài (chỉ đọc)
 scripts/docker-clean.sh   liệt kê (và với --apply, dọn) Docker; không bao giờ tự xoá volume có tên
 scripts/fonts.sh   Nerd Font cho Linux
+scripts/bookmarks.sh   quản lý bookmark bằng file Markdown (add, list, export, sync, dedupe)
 scripts/odoo-ls.sh   OdooLS cho Neovim (Odoo), bản ghim kèm checksum
 Brewfile           phần lõi: công cụ dòng lệnh
 Brewfile.devops    cloud, Kubernetes, Terraform, giám sát
