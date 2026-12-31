@@ -41,7 +41,7 @@ mise ls node          # các bản đã cài
 ## tmux
 
 Prefix là `C-f`; `C-f C-f` gửi `C-f` thật xuống ứng dụng. Cấu hình ở
-[config/tmux/tmux.conf](../config/tmux/tmux.conf), màu Rose Pine cùng bảng với Ghostty và Neovim.
+[config/tmux/tmux.conf](../config/tmux/tmux.conf). Giao diện gần như mặc định của tmux và không có mã màu cố định nào (chữ, nền lấy từ terminal), nên tự theo bảng màu sáng / tối của terminal; thanh trạng thái chỉ có tên phiên, cửa sổ, ngày giờ.
 
 | Phím | Làm gì |
 |---|---|
