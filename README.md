@@ -45,7 +45,7 @@ Còn vài việc phải làm tay vì cần mật khẩu / đăng nhập (script 
 
 ```
 config/            mọi cấu hình, link vào máy theo quy ước bên dưới
-  nvim/            Neovim 0.12 thuần (vim.pack) + giao diện NvChad: LSP, format, debug, viết tài liệu
+  nvim/            Neovim 0.12 thuần (vim.pack): LSP, format, debug, viết tài liệu
   fish/ tmux/ ghostty/ karabiner/ lazygit/ ...
   gh/ zed/         chỉ link từng file (config.yml, settings.json), xem Quy ước link
   .gitconfig       -> ~/.gitconfig

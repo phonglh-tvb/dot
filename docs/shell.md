@@ -56,7 +56,7 @@ Prefix là `C-f`; `C-f C-f` gửi `C-f` thật xuống ứng dụng. Cấu hình
 | `prefix O` | mở thư mục của pane bằng Finder (macOS) hoặc `xdg-open` (Linux) |
 | `prefix C-g` | navi: chọn một lệnh rồi dán vào pane vừa rời |
 | `C-h` `C-j` `C-k` `C-l` | nhảy pane không cần prefix; đang ở trong nvim thì phím được gửi cho nvim |
-| `M-h` `M-j` `M-k` `M-l` | đổi kích thước pane: dời biên 3 ô sang trái / xuống / lên / phải, cả trong copy mode. Đang ở trong nvim thì phím được gửi cho nvim (`Alt-h` là terminal ngang của NvChad); muốn đổi cỡ pane nvim thì bấm từ pane bên cạnh hoặc kéo biên bằng chuột |
+| `M-h` `M-j` `M-k` `M-l` | đổi kích thước pane: dời biên 3 ô sang trái / xuống / lên / phải, cả trong copy mode. Đang ở trong nvim thì phím được gửi cho nvim (`Alt-h` là terminal ngang của nvim); muốn đổi cỡ pane nvim thì bấm từ pane bên cạnh hoặc kéo biên bằng chuột |
 | `M-,` / `M-.` | đổi chỗ pane với pane kế |
 
 Phím của plugin: `prefix I` / `U` / `M-u` (tpm cài / cập nhật / dọn plugin), `prefix C-s` / `C-r`
@@ -66,7 +66,7 @@ Phím của plugin: `prefix I` / `U` / `M-u` (tpm cài / cập nhật / dọn pl
 `tmux-tilish` mang bố cục kiểu i3 và chiếm gần hết phím `Alt`: `M-1`…`M-0` chuyển cửa sổ,
 `M-H/J/K/L` đổi chỗ pane, `M-s` / `M-v` / `M-t` đổi layout, `M-z` phóng to, `M-Enter` pane mới, `M-Q`
 đóng pane, `M-n` đổi tên cửa sổ, `M-E` detach. Phím Alt của tmux đến trước nvim, nên trong tmux
-`Alt-v` của NvChad (terminal dọc) thành đổi layout.
+`Alt-v` của nvim (terminal dọc) thành đổi layout.
 
 > Plugin được nạp bằng dòng `run '~/.config/tmux/plugins/tpm/tpm'` và gán phím **sau** những gì đứng
 > trước dòng đó, nên trùng phím thì plugin thắng. tilish gán `M-h/j/k/l` thành chọn pane; bốn phím đổi

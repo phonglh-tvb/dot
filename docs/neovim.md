@@ -1,6 +1,6 @@
 # Neovim
 
-Cấu hình thuần Neovim 0.12, không dùng NvChad (bản distribution) hay lazy.nvim. Những gì Neovim đã có sẵn thì dùng bản gốc: `vim.pack` (quản lý plugin), `vim.lsp.config` / `vim.lsp.enable`, completion và snippet LSP (`vim.lsp.completion`, `vim.snippet`), `gc` để comment, treesitter highlight. Giao diện (statusline, tabufline, nvdash, đổi theme) vẫn là plugin `nvchad/ui` + `nvchad/base46`, chạy độc lập.
+Cấu hình thuần Neovim 0.12, không dùng NvChad (bản distribution) hay lazy.nvim. Những gì Neovim đã có sẵn thì dùng bản gốc: `vim.pack` (quản lý plugin), `vim.lsp.config` / `vim.lsp.enable`, completion và snippet LSP (`vim.lsp.completion`, `vim.snippet`), `gc` để comment, treesitter highlight. Giao diện cũng không còn gì của NvChad ([spec 0002](specs/0002-nvim-drop-nvchad.md)): theme là `rose-pine/neovim`, statusline và terminal tự viết bằng API gốc, không có thanh buffer.
 
 File này nói cấu hình được dựng thế nào. Cách dùng hằng ngày (phím tắt, debug, quy trình C#) ở [config/nvim/README.md](../config/nvim/README.md).
 
@@ -11,10 +11,10 @@ Trong `config/nvim/`:
 ```
 init.lua                 vào cấu hình
 lua/plugins.lua          danh sách plugin (vim.pack) + hook build
-lua/options.lua          tuỳ chọn (gồm mặc định NvChad đã chép lại)
-lua/mappings.lua         phím tắt (giữ nguyên bộ phím NvChad)
+lua/options.lua          tuỳ chọn
+lua/mappings.lua         phím tắt
 lua/autocmds.lua         indent theo ngôn ngữ, viết tài liệu, Java
-lua/configs/             lspconfig, conform, dap, jdtls, reading, rust, scaffold (:Scaffold), tools (danh sách Mason), ui, writing
+lua/configs/             lspconfig, conform, dap, jdtls, reading, rust, scaffold (:Scaffold), statusline, term, theme, tools (danh sách Mason), ui, writing
 after/lsp/<tên>.lua      cấu hình riêng của từng LSP server (xem mục LSP bên dưới)
 nvim-pack-lock.json      commit của từng plugin (đưa vào git)
 README.md                cách dùng: phím tắt và quy trình làm việc
@@ -28,9 +28,16 @@ README.md                cách dùng: phím tắt và quy trình làm việc
 - Cài plugin bị ngắt giữa chừng: khởi động sau sẽ tự xoá thư mục hỏng và cài lại.
 - Ba plugin cho việc đọc code, cấu hình ở `lua/configs/reading.lua`: `todo-comments.nvim` (nhãn trong comment, tìm bằng `:TodoTelescope`), `nvim-highlight-colors` (ô màu cạnh giá trị màu, kể cả class Tailwind), `gitlinker.nvim` (link GitHub của dòng đang đứng, cần Neovim 0.12). Phím ở [config/nvim/README.md](../config/nvim/README.md).
 
+## Giao diện
+
+- Theme `rose-pine/neovim` với `variant = "auto"` (`lua/configs/theme.lua`): theo `background`, mà Neovim tự đặt theo màu nền của terminal. Terminal sáng thì Rose Pine Dawn, tối thì Main, nên nvim sáng / tối cùng iTerm và hệ thống. Đổi tay: `:set background=light` hoặc `dark`; `Space th` chọn colorscheme khác.
+- Statusline (`lua/configs/statusline.lua`): chế độ, file, nhánh git, lỗi, tên LSP, vị trí. Màu nối vào nhóm của theme, không có mã hex.
+- Terminal (`lua/configs/term.lua`): `Space h` / `Space v` mở mới, `Alt-h` / `Alt-v` / `Alt-i` bật tắt (ngang, dọc, nổi).
+- Không có thanh buffer: chuyển bằng `Tab` / `Shift-Tab`, xem danh sách bằng `Space fb`.
+
 ## LSP
 
-- `lua/configs/lspconfig.lua` giữ phần dùng chung: danh sách server đưa cho `vim.lsp.enable`, cấu hình `"*"` (tắt semantic tokens), và `LspAttach` (completion gốc của Neovim, phím tắt, tắt `document_color` vì colorify của nvchad/ui đã lo).
+- `lua/configs/lspconfig.lua` giữ phần dùng chung: danh sách server đưa cho `vim.lsp.enable`, cấu hình `"*"` (tắt semantic tokens), và `LspAttach` (completion gốc của Neovim, phím tắt, tắt `document_color` vì `nvim-highlight-colors` đã lo).
 - Cấu hình riêng của từng server ở `after/lsp/<tên>.lua`, mỗi file `return` một bảng. Neovim nạp mọi `lsp/<tên>.lua` trên runtimepath và `after/` nạp sau cùng, nên bảng này merge **lên** dữ liệu `lsp/<tên>.lua` của nvim-lspconfig. Thêm server mới: thêm tên vào danh sách trong `lspconfig.lua`, cần sửa gì thì tạo thêm file trong `after/lsp/`.
 - Hai file là định nghĩa trọn vẹn vì nvim-lspconfig không có: `after/lsp/roslyn.lua` (nvim-lspconfig chỉ có `roslyn_ls`, không hỗ trợ Razor; server do roslyn.nvim tự bật, không qua `vim.lsp.enable`) và `after/lsp/odoo_ls.lua`.
 - Sửa `after/lsp/` xong, cách chắc nhất để biết không đổi hành vi: dump `vim.lsp.config[<tên>]` của mọi server ra file trước và sau rồi `diff` (xem bảng Kiểm chứng trong [AGENTS.md](../AGENTS.md)).
