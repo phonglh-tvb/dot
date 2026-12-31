@@ -8,7 +8,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
 ### Đổi
 
-- tmux về giao diện gần mặc định: bỏ bảng màu Rose Pine cố định, các "viên" bo tròn cần Nerd Font và nhánh git trên thanh trạng thái. Chữ và nền lấy từ terminal nên tự theo chế độ sáng / tối của hệ thống; phím tắt và plugin giữ nguyên.
+- tmux về giao diện gần mặc định: bỏ bảng màu Rose Pine cố định, các "viên" bo tròn cần Nerd Font và nhánh git trên thanh trạng thái. Chữ và nền lấy từ terminal nên tự theo chế độ sáng / tối của hệ thống; phím tắt và plugin giữ nguyên. [#42]
 - 18 plugin Neovim lên bản mới nhất (nvim-treesitter, nvim-lspconfig, gitsigns, nvim-tree, telescope, conform, rustaceanvim...); chỉ đổi `nvim-pack-lock.json`, cấu hình Lua không đổi. Máy nhận bằng `git pull` rồi `:packupdate ++lockfile` trong nvim; các bước và rủi ro ở mô tả PR. [#41]
 - OdooLS lên 1.6.2 (từ 1.6.1): thêm cờ `--color`, cảnh báo khi tsserver cũ hơn 6, sửa lỗi server còn sống sau khi client đóng. Không có khoá `odools.toml` nào đổi. Máy nhận bản mới bằng `git pull` rồi `./install.sh odoo`. [#40]
 
@@ -180,6 +180,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 [#39]: https://github.com/phonglh-tvb/dot/pull/39
 [#40]: https://github.com/phonglh-tvb/dot/pull/40
 [#41]: https://github.com/phonglh-tvb/dot/pull/41
+[#42]: https://github.com/phonglh-tvb/dot/pull/42
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34
