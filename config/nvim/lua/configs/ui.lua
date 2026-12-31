@@ -1,6 +1,6 @@
--- Plugin giao diện và tiện ích, cấu hình giống NvChad v2.5 (nvchad/configs/*) để giữ nguyên cảm giác
+-- Plugin giao diện và tiện ích
 
-require("nvim-web-devicons").setup { override = require "nvchad.icons.devicons" }
+require("nvim-web-devicons").setup {}
 
 -- indent guides
 local hooks = require "ibl.hooks"
@@ -60,11 +60,6 @@ require("telescope").setup {
     mappings = { n = { ["q"] = require("telescope.actions").close } },
   },
 }
--- picker "themes" (<leader>th) và "terms" (<leader>pt) do nvchad/ui cung cấp
-for _, ext in ipairs { "themes", "terms" } do
-  pcall(require("telescope").load_extension, ext)
-end
-
 require("nvim-autopairs").setup {
   fast_wrap = {},
   disable_filetype = { "TelescopePrompt", "vim" },

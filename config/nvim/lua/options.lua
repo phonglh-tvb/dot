@@ -2,8 +2,7 @@ local opt = vim.opt
 local o = vim.o
 local g = vim.g
 
----------------------------------- mặc định của NvChad v2.5 ----------------------------------
--- (chép lại từ nvchad/options.lua vì không còn dùng NvChad)
+---------------------------------- tuỳ chọn nền ----------------------------------
 o.laststatus = 3
 o.showmode = false
 o.splitkeep = "screen"
@@ -49,7 +48,7 @@ g.loaded_ruby_provider = 0
 -- binary do Mason cài
 vim.env.PATH = vim.fn.stdpath "data" .. "/mason/bin:" .. vim.env.PATH
 
----------------------------------- của bạn ----------------------------------
+---------------------------------- tuỳ chọn riêng ----------------------------------
 -- Template html/template của Go: parser gotmpl không inject HTML nên soạn như HTML
 -- (highlight, emmet, tự đóng tag đều dùng được)
 vim.filetype.add { extension = { gohtml = "html" } }
@@ -85,9 +84,8 @@ opt.foldmethod = "indent"
 opt.foldnestmax = 10
 opt.foldenable = false
 opt.autoread = true
-opt.showtabline = 2
 -- Viền cho float không tự chọn viền: hover (K), popup của gitsigns, Mason, which-key. "single" như các float
--- NvChad đã vẽ viền sẵn (diagnostic, signature, terminal nổi, chọn theme) để mọi float cùng một kiểu.
+-- đã vẽ viền sẵn (diagnostic, signature, terminal nổi) để mọi float cùng một kiểu.
 opt.winborder = "single"
 
 opt.undofile = true

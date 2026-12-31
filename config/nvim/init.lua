@@ -1,6 +1,5 @@
--- Neovim 0.12 thuần: plugin do vim.pack quản lý, giao diện là plugin nvchad/ui (không dùng NvChad)
+-- Neovim 0.12 thuần: plugin do vim.pack quản lý, không dùng NvChad hay plugin giao diện của nó
 vim.g.mapleader = " "
-vim.g.base46_cache = vim.fn.stdpath "data" .. "/base46/"
 
 require "options"
 require "plugins"

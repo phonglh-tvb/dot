@@ -17,7 +17,6 @@ for name, kind in vim.fs.dir(pack_dir) do
 end
 
 -- Hook phải đăng ký trước vim.pack.add để bắt cả lần cài đầu tiên
-local rebuild_theme = false
 local update_parsers = false
 
 vim.api.nvim_create_autocmd("PackChanged", {
@@ -27,9 +26,7 @@ vim.api.nvim_create_autocmd("PackChanged", {
       return
     end
 
-    if vim.tbl_contains({ "base46", "ui", "volt", "nvim-web-devicons" }, name) then
-      rebuild_theme = true
-    elseif name == "nvim-treesitter" and kind == "update" then
+    if name == "nvim-treesitter" and kind == "update" then
       update_parsers = true
     elseif name == "markdown-preview.nvim" then
       -- npm sửa yarn.lock; trả lại để plugin không bị coi là "có thay đổi cục bộ"
@@ -45,13 +42,8 @@ vim.api.nvim_create_autocmd("PackChanged", {
 })
 
 vim.pack.add({
-  -- Giao diện NvChad: statusline, tabufline, nvdash, đổi theme (nhánh v3.0 đi cùng NvChad 2.5)
+  -- Giao diện: theme, icon; plenary là thư viện của telescope
   gh "nvim-lua/plenary.nvim",
-  { src = gh "nvchad/base46", version = "v3.0" },
-  { src = gh "nvchad/ui", version = "v3.0" },
-  gh "nvzone/volt",
-  gh "nvzone/menu",
-  gh "nvzone/minty",
   gh "nvim-tree/nvim-web-devicons",
   { src = gh "rose-pine/neovim", name = "rose-pine" },
 
@@ -96,17 +88,8 @@ vim.pack.add({
   gh "iamcco/markdown-preview.nvim",
 }, { confirm = not headless })
 
--- Theme: rose-pine rồi base46 đè lên, giống thứ tự cũ của NvChad
-pcall(vim.cmd.colorscheme, "rose-pine")
-
-if rebuild_theme or not vim.uv.fs_stat(vim.g.base46_cache .. "defaults") then
-  require("base46").load_all_highlights()
-end
-for _, file in ipairs(vim.fn.readdir(vim.g.base46_cache)) do
-  dofile(vim.g.base46_cache .. file)
-end
-require "nvchad"
-
+require "configs.theme"
+require "configs.statusline"
 require "configs.ui"
 require "configs.reading"
 require("conform").setup(require "configs.conform")

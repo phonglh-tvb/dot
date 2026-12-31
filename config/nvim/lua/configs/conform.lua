@@ -1,5 +1,5 @@
 -- Ngôn ngữ không khai báo ở đây (rust, java, cs, toml...) rơi về LSP format
--- qua <leader>fm (lsp_fallback = true trong mappings của NvChad)
+-- qua <leader>fm (lsp_fallback = true trong lua/mappings.lua)
 local prettier = { "prettier" }
 
 local options = {

@@ -1,6 +1,6 @@
 local autocmd = vim.api.nvim_create_autocmd
 
--- Treesitter highlight cho mọi filetype có parser (giống NvChad); không có parser thì pcall bỏ qua
+-- Treesitter highlight cho mọi filetype có parser; không có parser thì pcall bỏ qua
 autocmd("FileType", {
   pattern = "*",
   callback = function()
