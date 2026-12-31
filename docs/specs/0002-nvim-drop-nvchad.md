@@ -2,7 +2,7 @@
 
 - **Trạng thái:** đã làm
 - **Ngày:** 2026-12-31
-- **PR:** (xem [CHANGELOG.md](../../CHANGELOG.md), mục 2026-12-31)
+- **PR:** #43
 - **Liên quan:** [docs/neovim.md](../neovim.md), `config/nvim/lua/plugins.lua`, `config/nvim/lua/configs/{theme,statusline,term}.lua`
 
 ## Bối cảnh

@@ -8,14 +8,14 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
 ### Đổi
 
-- Neovim không còn dùng NvChad: theme là `rose-pine/neovim` ở chế độ tự động nên nvim sáng / tối theo terminal; statusline và terminal tự viết bằng API gốc (`lua/configs/{theme,statusline,term}.lua`); `Tab` / `Shift-Tab` chuyển buffer, `Space x` đóng buffer mà giữ cửa sổ, `Space th` chọn colorscheme bằng Telescope. Phím còn lại giữ nguyên. Thiết kế ở [spec 0002](docs/specs/0002-nvim-drop-nvchad.md); các bước dọn máy ở mô tả PR.
+- Neovim không còn dùng NvChad: theme là `rose-pine/neovim` ở chế độ tự động nên nvim sáng / tối theo terminal; statusline và terminal tự viết bằng API gốc (`lua/configs/{theme,statusline,term}.lua`); `Tab` / `Shift-Tab` chuyển buffer, `Space x` đóng buffer mà giữ cửa sổ, `Space th` chọn colorscheme bằng Telescope. Phím còn lại giữ nguyên. Thiết kế ở [spec 0002](docs/specs/0002-nvim-drop-nvchad.md); các bước dọn máy ở mô tả PR. [#43]
 - tmux về giao diện gần mặc định: bỏ bảng màu Rose Pine cố định, các "viên" bo tròn cần Nerd Font và nhánh git trên thanh trạng thái. Chữ và nền lấy từ terminal nên tự theo chế độ sáng / tối của hệ thống; phím tắt và plugin giữ nguyên. [#42]
 - 18 plugin Neovim lên bản mới nhất (nvim-treesitter, nvim-lspconfig, gitsigns, nvim-tree, telescope, conform, rustaceanvim...); chỉ đổi `nvim-pack-lock.json`, cấu hình Lua không đổi. Máy nhận bằng `git pull` rồi `:packupdate ++lockfile` trong nvim; các bước và rủi ro ở mô tả PR. [#41]
 - OdooLS lên 1.6.2 (từ 1.6.1): thêm cờ `--color`, cảnh báo khi tsserver cũ hơn 6, sửa lỗi server còn sống sau khi client đóng. Không có khoá `odools.toml` nào đổi. Máy nhận bản mới bằng `git pull` rồi `./install.sh odoo`. [#40]
 
 ### Bỏ
 
-- Năm plugin của hệ NvChad (`nvchad/base46`, `nvchad/ui`, `nvzone/volt`, `nvzone/menu`, `nvzone/minty`), `lua/chadrc.lua`, thanh buffer ở trên cùng, phím `Space ch` (bảng tra NvChad) và `Space pt` (chọn terminal ẩn).
+- Năm plugin của hệ NvChad (`nvchad/base46`, `nvchad/ui`, `nvzone/volt`, `nvzone/menu`, `nvzone/minty`), `lua/chadrc.lua`, thanh buffer ở trên cùng, phím `Space ch` (bảng tra NvChad) và `Space pt` (chọn terminal ẩn). [#43]
 
 ## 2026-12-10
 
@@ -186,6 +186,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 [#40]: https://github.com/phonglh-tvb/dot/pull/40
 [#41]: https://github.com/phonglh-tvb/dot/pull/41
 [#42]: https://github.com/phonglh-tvb/dot/pull/42
+[#43]: https://github.com/phonglh-tvb/dot/pull/43
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34
