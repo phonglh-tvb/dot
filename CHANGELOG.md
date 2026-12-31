@@ -6,6 +6,10 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
 ## 2027-01-01
 
+### Thêm
+
+- `scripts/bookmarks.sh` quản lý bookmark kỹ thuật bằng một file Markdown ngoài repo (mặc định `~/.config/bookmarks/bookmarks.md`): `add` vào đúng thư mục, `list` (lọc theo thư mục / từ khoá), `export` HTML để backup hoặc nhập vào trình duyệt, `sync` gộp từ file `.md` / `.html` / URL, `dedupe` bỏ URL trùng. Cách dùng ở [docs/bookmarks.md](docs/bookmarks.md), thiết kế ở [spec 0003](docs/specs/0003-bookmarks.md). [#45]
+
 ### Đổi
 
 - Thanh trạng thái tmux dễ nhìn hơn sau lần đưa về mặc định: `[tên phiên]` và cửa sổ hiện tại tím đậm, cửa sổ khác mờ, ngày giờ phân tầng, viền pane đang chọn màu tím; bỏ các cờ `*` `-` `#` và khối trắng đảo màu. Vẫn không có mã hex hay Nerd Font, chỉ dùng tên màu ANSI nên theo được bảng màu sáng / tối của terminal. [#44]
@@ -194,6 +198,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 [#42]: https://github.com/phonglh-tvb/dot/pull/42
 [#43]: https://github.com/phonglh-tvb/dot/pull/43
 [#44]: https://github.com/phonglh-tvb/dot/pull/44
+[#45]: https://github.com/phonglh-tvb/dot/pull/45
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34

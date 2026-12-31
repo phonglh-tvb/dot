@@ -107,6 +107,7 @@ Phạm vi: Homebrew (`brew outdated`), runtime mise (`mise outdated`), plugin Ne
 | Database dev, quét gói | `docker/`, `ansible/` |
 | VM Lima chạy Docker | `lima/dev.yaml` (chỉ là khuôn tạo VM; sửa không đổi VM đang chạy) |
 | Dọn Docker | `scripts/docker-clean.sh` |
+| Quản lý bookmark | `scripts/bookmarks.sh` (dữ liệu nằm ngoài repo, mặc định `~/.config/bookmarks/`), cách dùng ở `docs/bookmarks.md` |
 | Mặc định SSH dùng chung | `config/ssh/defaults.conf` (không bao giờ đưa host, IP, khoá vào repo) |
 | Tài liệu theo mảng | `docs/neovim.md`, `docs/docker.md`, `docs/shell.md`, `docs/git.md`, `docs/linux.md`, `docs/secrets.md`. README chỉ giữ cài mới, mục lục tài liệu, bố cục và việc thường làm |
 | Spec, lịch sử thay đổi | `docs/specs/` (số kế tiếp, thêm vào bảng trong `docs/specs/README.md`), `CHANGELOG.md` |
