@@ -4,6 +4,12 @@ Những thay đổi đáng kể của repo, mới nhất ở trên. Repo không 
 
 Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
+## 2026-12-31
+
+### Đổi
+
+- OdooLS lên 1.6.2 (từ 1.6.1): thêm cờ `--color`, cảnh báo khi tsserver cũ hơn 6, sửa lỗi server còn sống sau khi client đóng. Không có khoá `odools.toml` nào đổi. Máy nhận bản mới bằng `git pull` rồi `./install.sh odoo`. [#40]
+
 ## 2026-12-10
 
 ### Thêm
@@ -170,6 +176,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 [#37]: https://github.com/phonglh-tvb/dot/pull/37
 [#38]: https://github.com/phonglh-tvb/dot/pull/38
 [#39]: https://github.com/phonglh-tvb/dot/pull/39
+[#40]: https://github.com/phonglh-tvb/dot/pull/40
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34
