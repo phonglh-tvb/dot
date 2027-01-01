@@ -62,6 +62,7 @@ scripts/docker-clean.sh   liệt kê (và với --apply, dọn) Docker; không b
 scripts/fonts.sh   Nerd Font cho Linux
 scripts/bookmarks.sh   quản lý bookmark bằng file Markdown (add, list, export, sync, dedupe)
 scripts/theme.sh   đổi theme iTerm + Neovim cùng lúc, cùng sáng hoặc tối; bảng màu ở scripts/theme-palettes.tsv
+scripts/utftex-md.sh   bộ chuyển công thức LaTeX cho render-markdown.nvim: đổi lệnh utftex không biết (\land, \gcd...) sang lệnh tương đương
 scripts/odoo-ls.sh   OdooLS cho Neovim (Odoo), bản ghim kèm checksum
 Brewfile           phần lõi: công cụ dòng lệnh
 Brewfile.devops    cloud, Kubernetes, Terraform, giám sát
