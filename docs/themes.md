@@ -29,8 +29,10 @@ theme                     # đang dùng gì
 | `catppuccin` | Mocha | Latte | `catppuccin/nvim` |
 | `tokyonight` | Night | Day | `folke/tokyonight.nvim` |
 | `gruvbox` | Dark | Light | `ellisonleao/gruvbox.nvim` |
-| `everforest` | Dark (medium) | Light (medium) | `sainnhe/everforest` |
+| `everforest` | Dark (medium) | Light (medium, đã chỉnh độ tương phản) | `sainnhe/everforest` |
 | `kanagawa` | Wave | Lotus | `rebelot/kanagawa.nvim` |
+
+**Everforest sáng đã chỉnh riêng** vì bản gốc khó đọc: chữ chính `#5c6a72` chỉ 5,2:1 trên nền kem, comment 2,6:1, các màu chỉ 2 đến 3:1, và bộ iTerm có sẵn dùng lại y nguyên 8 màu pastel của bản tối (`yellow` 2,1:1). Bản chỉnh: chữ `#232a2e` (13,5:1); màu cú pháp và ANSI thường giữ sắc độ nhưng hạ độ sáng tới 4,5:1; màu sáng (chữ đậm có màu) 4:1. Bản tối giữ nguyên. Giá trị nằm ở hàng `everforest light` của [scripts/theme-palettes.tsv](../scripts/theme-palettes.tsv) (iTerm) và `everforest_light` trong [config/nvim/lua/configs/theme.lua](../config/nvim/lua/configs/theme.lua) (Neovim); hai nơi phải giống nhau.
 
 Chưa chọn gì thì là `rose-pine auto`, đúng như trước khi có lệnh này. tmux chỉ dùng tên màu ANSI nên tự theo bảng màu của iTerm, không cần làm gì thêm.
 

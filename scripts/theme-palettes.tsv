@@ -9,8 +9,15 @@
 #   gruvbox     mbadolato/iTerm2-Color-Schemes (Gruvbox Dark, Gruvbox Light)
 #   everforest  mbadolato/iTerm2-Color-Schemes (Everforest Dark Med, Everforest Light Med)
 #   kanagawa    mbadolato/iTerm2-Color-Schemes (Kanagawa Wave, Kanagawa Lotus)
-# Chỉ chỉnh một chỗ: bg của everforest (bộ iTerm có sẵn dùng #232a2e và #efebd4) đặt thành #2d353b và #fdf6e3,
-# đúng màu nền của plugin Neovim, để nền terminal và nền Neovim trùng nhau, không có vệt lệch giữa hai vùng.
+# Chỉ chỉnh hai chỗ, đều ở everforest:
+#   - bg (bộ iTerm có sẵn dùng #232a2e và #efebd4) đặt thành #2d353b và #fdf6e3, đúng màu nền của plugin Neovim,
+#     để nền terminal và nền Neovim trùng nhau, không có vệt lệch giữa hai vùng.
+#   - bản sáng: bộ có sẵn dùng y nguyên 8 màu pastel của bản tối nên chữ chìm trên nền kem (chữ chính 5,2:1,
+#     yellow 2,1:1, 'white' 1,1:1). Chữ chính và chữ đậm (cột bold; iTerm dùng nó cho chữ đậm màu mặc định, cũ
+#     là #dfa000, 2,1:1) thành #232a2e (13,5:1). Màu thường c1 đến c6 giữ sắc độ của
+#     Everforest nhưng hạ độ sáng tới 4,5:1; màu sáng c9 đến c14 tới 4:1 (chữ đậm có màu dùng chúng, vì iTerm
+#     bật 'Use Bright Bold'). c0 là chữ đen, c8 là xám đọc được (4,5:1). Phần Neovim dùng cùng giá trị
+#     (lua/configs/theme.lua), nên sửa ở đây thì sửa ở đó.
 #
 # theme      mode  bg      fg      bold    cursor  cursor_text selection selected_text c0      c1      c2      c3      c4      c5      c6      c7      c8      c9      c10     c11     c12     c13     c14     c15
 rose-pine  dark  #191724 #e0def4 #e0def4 #e0def4 #191724     #403d52   #e0def4       #26233a #eb6f92 #31748f #f6c177 #9ccfd8 #c4a7e7 #ebbcba #e0def4 #6e6a86 #eb6f92 #31748f #f6c177 #9ccfd8 #c4a7e7 #ebbcba #e0def4
@@ -22,6 +29,6 @@ tokyonight light #e1e2e7 #3760bf #118c74 #3760bf #e1e2e7     #b7c1e3   #3760bf  
 gruvbox    dark  #282828 #ebdbb2 #ebdbb2 #ebdbb2 #282828     #665c54   #ebdbb2       #282828 #cc241d #98971a #d79921 #458588 #b16286 #689d6a #a89984 #928374 #fb4934 #b8bb26 #fabd2f #83a598 #d3869b #8ec07c #ebdbb2
 gruvbox    light #fbf1c7 #3c3836 #3c3836 #3c3836 #fbf1c7     #3c3836   #fbf1c7       #fbf1c7 #cc241d #98971a #d79921 #458588 #b16286 #689d6a #7c6f64 #928374 #9d0006 #79740e #b57614 #076678 #8f3f71 #427b58 #3c3836
 everforest dark  #2d353b #d3c6aa #dbbc7f #e69875 #543a48     #543a48   #d3c6aa       #7a8478 #e67e80 #a7c080 #dbbc7f #7fbbb3 #d699b6 #83c092 #f2efdf #a6b0a0 #f85552 #8da101 #dfa000 #3a94c5 #df69ba #35a77c #fffbef
-everforest light #fdf6e3 #5c6a72 #dfa000 #f57d26 #eaedc8     #eaedc8   #5c6a72       #7a8478 #e67e80 #a7c080 #dbbc7f #7fbbb3 #d699b6 #83c092 #f2efdf #a6b0a0 #f85552 #8da101 #dfa000 #3a94c5 #df69ba #35a77c #fffbef
+everforest light #fdf6e3 #232a2e #232a2e #f57d26 #eaedc8     #eaedc8   #232a2e       #232a2e #e20d09 #697801 #926900 #2f78a0 #c92b97 #287e5e #f2efdf #677465 #f10e0a #708001 #9d7000 #3281ab #d434a2 #2b8865 #fffbef
 kanagawa   dark  #1f1f28 #dcd7ba #dcd7ba #dcd7ba #1f1f28     #dcd7ba   #1f1f28       #090618 #c34043 #76946a #c0a36e #7e9cd8 #957fb8 #6a9589 #c8c093 #727169 #e82424 #98bb6c #e6c384 #7fb4ca #938aa9 #7aa89f #dcd7ba
 kanagawa   light #f2ecbc #545464 #545464 #43436c #f2ecbc     #545464   #f2ecbc       #1f1f28 #c84053 #6f894e #77713f #4d699b #b35b79 #597b75 #545464 #8a8980 #d7474b #6e915f #836f4a #6693bf #624c83 #5e857a #43436c
