@@ -26,6 +26,7 @@ README.md                cách dùng: phím tắt và quy trình làm việc
 - Cập nhật plugin: `:lua vim.pack.update()`, xem thay đổi, `:write` để chấp nhận, rồi commit lockfile. Hoàn lại: `git checkout HEAD -- nvim-pack-lock.json` rồi `:restart`.
 - Công cụ (LSP, formatter, debug adapter) khai báo một chỗ trong `lua/configs/tools.lua`; `mason-tool-installer` tự cài những gói còn thiếu. Cài lại bằng tay: `:MasonToolsInstall`.
 - Cài plugin bị ngắt giữa chừng: khởi động sau sẽ tự xoá thư mục hỏng và cài lại.
+- Công thức LaTeX (`$...$`, `$$...$$`) trong Markdown được `render-markdown.nvim` vẽ ngay trong buffer, cần đủ hai thứ: parser treesitter `latex` (`lua/configs/treesitter.lua`) và `utftex` (`Brewfile`) để đổi LaTeX sang ký tự Unicode. Thiếu một trong hai thì công thức vẫn hiện nguyên mã nguồn và không có lỗi nào; `:checkhealth render-markdown` cho biết thứ nào thiếu.
 - Ba plugin cho việc đọc code, cấu hình ở `lua/configs/reading.lua`: `todo-comments.nvim` (nhãn trong comment, tìm bằng `:TodoTelescope`), `nvim-highlight-colors` (ô màu cạnh giá trị màu, kể cả class Tailwind), `gitlinker.nvim` (link GitHub của dòng đang đứng, cần Neovim 0.12). Phím ở [config/nvim/README.md](../config/nvim/README.md).
 
 ## Giao diện

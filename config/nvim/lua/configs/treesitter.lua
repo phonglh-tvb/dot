@@ -10,8 +10,8 @@ M.parsers = {
   "python", "go", "gomod", "gosum", "gowork", "gotmpl", "rust", "java", "c_sharp", "razor", "c", "cpp", "php",
   -- Odoo: view / QWeb là xml
   "xml",
-  -- tài liệu
-  "markdown", "markdown_inline",
+  -- tài liệu; latex để render-markdown.nvim nhận ra khối công thức (vẽ ra cần thêm `utftex` trong Brewfile)
+  "markdown", "markdown_inline", "latex",
   -- khác
   "bash", "dockerfile", "sql", "regex", "diff", "gitcommit", "git_rebase", "gitignore", "ini", "make",
 }
