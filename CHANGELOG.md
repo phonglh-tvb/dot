@@ -20,6 +20,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 ### Sửa
 
 - Everforest bản sáng dễ đọc hơn ở cả iTerm lẫn Neovim: chữ gần đen (`#232a2e`), màu cú pháp và màu ANSI hạ độ sáng để đạt tương phản 4 đến 4,5:1 (trước đó 2 đến 3:1; bộ iTerm có sẵn còn dùng nhầm bảng pastel của bản tối, chữ đậm thì vàng nhạt). Bản tối và các theme khác không đổi. [#48]
+- Công thức LaTeX (`$...$`, `$$...$$`) trong file Markdown hiện ngay trong buffer Neovim thay vì nguyên mã nguồn: thêm `utftex` vào `Brewfile` (đổi LaTeX sang ký tự Unicode cho `render-markdown.nvim`) và parser treesitter `latex` vào `configs/treesitter.lua`. Trước đó máy chỉ có parser (cài tay) mà thiếu công cụ chuyển đổi, nên plugin bỏ qua công thức mà không báo lỗi gì; cách kiểm ở [docs/neovim.md](docs/neovim.md). [#50]
 
 ## 2026-12-31
 
@@ -209,6 +210,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 [#46]: https://github.com/phonglh-tvb/dot/pull/46
 [#47]: https://github.com/phonglh-tvb/dot/pull/47
 [#48]: https://github.com/phonglh-tvb/dot/pull/48
+[#50]: https://github.com/phonglh-tvb/dot/pull/50
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34
