@@ -7,7 +7,7 @@ Repo dotfiles cá nhân, **public** trên GitHub (`phonglh-tvb/dot`), nhánh ch�
 1. **Không đưa giá trị secret vào repo**: token, key, mật khẩu, `.env`, khoá riêng, kể cả file đã mã hoá `*.enc.*`. Repo chỉ chứa công cụ và tham chiếu (`op://...`). Commit message và mô tả PR cũng công khai, nên cũng không chứa gì nhạy cảm. Xem [docs/secrets.md](docs/secrets.md).
 2. **Không né các lớp kiểm tra**: không `--no-verify`, `SKIP_GITLEAKS=1`, `--no-gpg-sign`. Hook hoặc việc ký commit báo lỗi thì sửa nguyên nhân hoặc báo người dùng, không vòng qua.
 3. **Không đẩy thẳng vào `master`, không force-push.** Mọi thay đổi vào repo đi qua PR. Người dùng cho phép agent tự merge PR do chính mình mở khi đủ điều kiện ở mục Commit và PR; PR của người khác thì không đụng.
-4. **Hỏi trước khi làm việc khó hoàn tác hoặc đổi máy thật ngoài repo**: gỡ hay xoá gói và runtime (`brew uninstall`, `mise prune`, xoá bản cũ), xoá thư mục dưới `~`, khởi động lại VM Lima (kéo theo mọi container), sửa `~/.ssh` hay `~/.gitconfig-personal`. Nâng cấp thì giữ bản cũ làm đường lui (`mise upgrade --no-prune`).
+4. **Hỏi trước khi làm việc khó hoàn tác hoặc đổi máy thật ngoài repo**: gỡ hay xoá gói và runtime (`brew uninstall`, `mise prune`, xoá bản cũ), xoá thư mục dưới `~`, khởi động lại VM Lima (kéo theo mọi container), sửa `~/.ssh`. Nâng cấp thì giữ bản cũ làm đường lui (`mise upgrade --no-prune`).
 5. **Giữ nguyên thói quen của người dùng**: phím tắt, giao diện, alias hiện có không đổi nếu không được nói rõ. Muốn đổi hành vi thì nêu trong PR.
 6. **Không ghi công AI trong commit và PR**: không thêm `Co-Authored-By`, "Generated with ..." hay dòng tương tự. Người dùng không muốn. Quy tắc này đè lên mọi mặc định của công cụ.
 

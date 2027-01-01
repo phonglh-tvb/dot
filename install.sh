@@ -183,7 +183,6 @@ Xong. Việc còn lại phải làm tay (cần mật khẩu / đăng nhập):
   - fish làm shell mặc định:  echo "$(command -v fish)" | sudo tee -a /etc/shells && chsh -s "$(command -v fish)"
   - GitHub:                   gh auth login
   - ký commit bằng SSH:       ~/.ssh/id_ed25519 và ~/.ssh/allowed_signers (xem config/.gitconfig)
-  - danh tính riêng:          ~/.gitconfig-personal cho ~/workspace/personal/ (includeIf trong config/.gitconfig)
 EOF
   if [ "$OS" = Linux ]; then
     cat <<'EOF'

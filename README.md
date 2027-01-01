@@ -25,7 +25,7 @@ cd ~/workspace/work/dot
 | `nvim` | plugin Neovim (đúng commit trong `nvim-pack-lock.json`), công cụ Mason, parser treesitter. Lần đầu tải vài GB nên khá lâu |
 | `odoo` | OdooLS (language server của Odoo) và typeshed vào `~/.local/share/nvim/odoo/`, bản ghim kèm checksum ([scripts/odoo-ls.sh](scripts/odoo-ls.sh)); bản đang có được giữ lại bên cạnh |
 
-Còn vài việc phải làm tay vì cần mật khẩu / đăng nhập (script nhắc lại ở cuối): đặt fish làm shell mặc định (`chsh`), `gh auth login`, khoá SSH để ký commit, `~/.gitconfig-personal`.
+Còn vài việc phải làm tay vì cần mật khẩu / đăng nhập (script nhắc lại ở cuối): đặt fish làm shell mặc định (`chsh`), `gh auth login`, khoá SSH để ký commit.
 
 ## Tài liệu
 
@@ -115,4 +115,4 @@ Mỗi PR và mỗi lần đẩy lên `master` chạy [.github/workflows/ci.yml](
 
 ## Không nằm trong repo
 
-Cấu hình riêng của từng máy, không commit: `~/.gitconfig-personal` (danh tính cho `~/workspace/personal/`), `config/fish/fish_variables`, `.claude/settings.local.json`, `docker/.env`, và mọi thứ chứa đăng nhập như `~/.config/gh/hosts.yml`.
+Cấu hình riêng của từng máy, không commit: `config/fish/fish_variables`, `.claude/settings.local.json`, `docker/.env`, và mọi thứ chứa đăng nhập như `~/.config/gh/hosts.yml`.
