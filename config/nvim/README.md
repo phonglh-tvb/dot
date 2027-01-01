@@ -89,7 +89,7 @@ Mọi lệnh chép đi thẳng vào clipboard hệ thống; vùng vừa yank nh�
 | `Ctrl-x` | Thoát terminal mode để di chuyển như buffer thường |
 | `Space th` | Chọn colorscheme (Telescope, có xem trước) |
 
-Nền sáng hay tối theo terminal (iTerm sáng thì nvim dùng Rose Pine Dawn). Đổi tay: `:set background=light` hoặc `dark`.
+Theme và nền sáng / tối do lệnh `theme` quyết định (xem [docs/themes.md](../../docs/themes.md)); chưa chọn gì thì Rose Pine theo terminal (iTerm sáng thì nvim dùng Dawn). Đổi tay tạm: `:set background=light` hoặc `dark`.
 
 ## Debug
 

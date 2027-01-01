@@ -1,6 +1,6 @@
 # Neovim
 
-Cấu hình thuần Neovim 0.12, không dùng NvChad (bản distribution) hay lazy.nvim. Những gì Neovim đã có sẵn thì dùng bản gốc: `vim.pack` (quản lý plugin), `vim.lsp.config` / `vim.lsp.enable`, completion và snippet LSP (`vim.lsp.completion`, `vim.snippet`), `gc` để comment, treesitter highlight. Giao diện cũng không còn gì của NvChad ([spec 0002](specs/0002-nvim-drop-nvchad.md)): theme là `rose-pine/neovim`, statusline và terminal tự viết bằng API gốc, không có thanh buffer.
+Cấu hình thuần Neovim 0.12, không dùng NvChad (bản distribution) hay lazy.nvim. Những gì Neovim đã có sẵn thì dùng bản gốc: `vim.pack` (quản lý plugin), `vim.lsp.config` / `vim.lsp.enable`, completion và snippet LSP (`vim.lsp.completion`, `vim.snippet`), `gc` để comment, treesitter highlight. Giao diện cũng không còn gì của NvChad ([spec 0002](specs/0002-nvim-drop-nvchad.md)): theme chọn bằng lệnh `theme` ([docs/themes.md](themes.md)), statusline và terminal tự viết bằng API gốc, không có thanh buffer.
 
 File này nói cấu hình được dựng thế nào. Cách dùng hằng ngày (phím tắt, debug, quy trình C#) ở [config/nvim/README.md](../config/nvim/README.md).
 
@@ -30,7 +30,7 @@ README.md                cách dùng: phím tắt và quy trình làm việc
 
 ## Giao diện
 
-- Theme `rose-pine/neovim` với `variant = "auto"` (`lua/configs/theme.lua`): theo `background`, mà Neovim tự đặt theo màu nền của terminal. Terminal sáng thì Rose Pine Dawn, tối thì Main, nên nvim sáng / tối cùng iTerm và hệ thống. Đổi tay: `:set background=light` hoặc `dark`; `Space th` chọn colorscheme khác.
+- Theme (`lua/configs/theme.lua`): sáu theme cài sẵn (Rose Pine, Catppuccin, Tokyo Night, Gruvbox, Everforest, Kanagawa), cái đang dùng và chế độ sáng / tối lấy từ `~/.local/state/dot/theme` do lệnh `theme` ghi, xem [docs/themes.md](themes.md). Chưa chọn gì thì là Rose Pine theo `background`, mà Neovim tự đặt theo màu nền terminal nên nvim sáng / tối cùng iTerm và hệ thống. Đang mở mà lệnh `theme` đổi thì tự nạp lại. Đổi tay tạm: `:set background=light` hoặc `dark`; `Space th` chọn colorscheme khác.
 - Statusline (`lua/configs/statusline.lua`): chế độ, file, nhánh git, lỗi, tên LSP, vị trí. Màu nối vào nhóm của theme, không có mã hex.
 - Terminal (`lua/configs/term.lua`): `Space h` / `Space v` mở mới, `Alt-h` / `Alt-v` / `Alt-i` bật tắt (ngang, dọc, nổi).
 - Không có thanh buffer: chuyển bằng `Tab` / `Shift-Tab`, xem danh sách bằng `Space fb`.

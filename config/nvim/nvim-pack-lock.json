@@ -4,6 +4,10 @@
       "rev": "9653e27aa10ea31111e265f17702a9ccc8db7a0e",
       "src": "https://github.com/b0o/SchemaStore.nvim"
     },
+    "catppuccin": {
+      "rev": "0fc09c2756ba025daca0ade5134665cadd78c5c9",
+      "src": "https://github.com/catppuccin/nvim"
+    },
     "conform.nvim": {
       "rev": "d016443b1275c990cb7b278777e1129ee403191f",
       "src": "https://github.com/stevearc/conform.nvim"
@@ -11,6 +15,10 @@
     "crates.nvim": {
       "rev": "7a041178d8921aa7d4cf1870d827b895aae758b3",
       "src": "https://github.com/saecki/crates.nvim"
+    },
+    "everforest": {
+      "rev": "755cfac99d7390ca5c23de120a5145267e73f496",
+      "src": "https://github.com/sainnhe/everforest"
     },
     "gitlinker.nvim": {
       "rev": "d5bbd0861dbc242ad885aabb18f00551efc4f613",
@@ -20,9 +28,17 @@
       "rev": "af9d944f1975414b5642cc189fb80af65f04d547",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
+    "gruvbox.nvim": {
+      "rev": "48262cda6a8a921b159c8ec3e21b48ccd870b7b2",
+      "src": "https://github.com/ellisonleao/gruvbox.nvim"
+    },
     "indent-blankline.nvim": {
       "rev": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
       "src": "https://github.com/lukas-reineke/indent-blankline.nvim"
+    },
+    "kanagawa.nvim": {
+      "rev": "bb85e4bfc8d89b0e62c8fa53ccdd13d12e2f77b3",
+      "src": "https://github.com/rebelot/kanagawa.nvim"
     },
     "markdown-preview.nvim": {
       "rev": "a923f5fc5ba36a3b17e289dc35dc17f66d0548ee",
@@ -121,6 +137,10 @@
     "todo-comments.nvim": {
       "rev": "31e3c38ce9b29781e4422fc0322eb0a21f4e8668",
       "src": "https://github.com/folke/todo-comments.nvim"
+    },
+    "tokyonight.nvim": {
+      "rev": "590951094a8f0b422b17c45788500fd719de86aa",
+      "src": "https://github.com/folke/tokyonight.nvim"
     },
     "which-key.nvim": {
       "rev": "3aab2147e74890957785941f0c1ad87d0a44c15a",

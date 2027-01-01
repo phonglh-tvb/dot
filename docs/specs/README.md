@@ -26,3 +26,4 @@ Trạng thái: `nháp` (đang bàn), `đã làm` (đã merge), `thay bởi NNNN`
 | 0001 | [SQL Server trên Docker context `dev` (Lima)](0001-lima-mssql.md) | đã làm |
 | 0002 | [Bỏ hẳn NvChad khỏi Neovim](0002-nvim-drop-nvchad.md) | đã làm |
 | 0003 | [Script quản lý bookmark kỹ thuật](0003-bookmarks.md) | đã làm |
+| 0004 | [Đổi theme iTerm và Neovim bằng một lệnh](0004-themes.md) | đã làm |

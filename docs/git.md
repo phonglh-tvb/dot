@@ -107,7 +107,7 @@ cấu hình mặc định để tra):
 
 | Khoá | Vì sao |
 |---|---|
-| `gui.theme.*` | Rose Pine, cùng màu với Ghostty và Neovim |
+| `gui.theme.*` | Rose Pine cố định, cùng màu với Ghostty và Neovim lúc mặc định; không đổi theo lệnh `theme` ([docs/themes.md](themes.md)) |
 | `gui.nerdFontsVersion: "3"` | không khai báo thì lazygit không vẽ icon dù font đã là Nerd Font |
 | `git.diffRenderers` | diff đi qua `delta` như mọi lệnh git khác; `--{{colorScheme}}` thành `--dark` hay `--light` theo nền terminal, phần còn lại delta đọc từ mục `[delta]` của `~/.gitconfig` |
 | `git.autoFetch: false` | không tự fetch mỗi phút; fetch tay bằng phím `f` |

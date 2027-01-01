@@ -46,6 +46,12 @@ vim.pack.add({
   gh "nvim-lua/plenary.nvim",
   gh "nvim-tree/nvim-web-devicons",
   { src = gh "rose-pine/neovim", name = "rose-pine" },
+  -- Các theme còn lại để scripts/theme.sh chọn (lua/configs/theme.lua); ở đây chỉ cài, màu nào dùng thì do trạng thái
+  { src = gh "catppuccin/nvim", name = "catppuccin" }, -- tên repo là "nvim", đặt lại cho khỏi lẫn
+  gh "folke/tokyonight.nvim",
+  gh "ellisonleao/gruvbox.nvim",
+  gh "sainnhe/everforest",
+  gh "rebelot/kanagawa.nvim",
 
   -- Trình duyệt file, tìm kiếm, git, phím tắt
   gh "nvim-tree/nvim-tree.lua",

@@ -1,0 +1,27 @@
+# Bảng màu cho scripts/theme.sh: mỗi dòng là một theme ở một chế độ (dark hoặc light), màu dạng #rrggbb.
+# Cột: theme, mode, bg, fg, bold, cursor, cursor_text, selection, selected_text, rồi c0..c15 là 16 màu ANSI.
+# Thêm theme: thêm đủ hai dòng dark và light ở đây, và một mục cùng tên trong config/nvim/lua/configs/theme.lua.
+#
+# Nguồn: file .itermcolors chính thức của từng theme, đọc ra nguyên giá trị (giấy phép xem ở repo gốc):
+#   rose-pine   rose-pine/iterm (Rose Pine, Rose Pine Dawn)
+#   catppuccin  catppuccin/iterm (Mocha, Latte)
+#   tokyonight  folke/tokyonight.nvim, thư mục extras/iterm (night, day)
+#   gruvbox     mbadolato/iTerm2-Color-Schemes (Gruvbox Dark, Gruvbox Light)
+#   everforest  mbadolato/iTerm2-Color-Schemes (Everforest Dark Med, Everforest Light Med)
+#   kanagawa    mbadolato/iTerm2-Color-Schemes (Kanagawa Wave, Kanagawa Lotus)
+# Chỉ chỉnh một chỗ: bg của everforest (bộ iTerm có sẵn dùng #232a2e và #efebd4) đặt thành #2d353b và #fdf6e3,
+# đúng màu nền của plugin Neovim, để nền terminal và nền Neovim trùng nhau, không có vệt lệch giữa hai vùng.
+#
+# theme      mode  bg      fg      bold    cursor  cursor_text selection selected_text c0      c1      c2      c3      c4      c5      c6      c7      c8      c9      c10     c11     c12     c13     c14     c15
+rose-pine  dark  #191724 #e0def4 #e0def4 #e0def4 #191724     #403d52   #e0def4       #26233a #eb6f92 #31748f #f6c177 #9ccfd8 #c4a7e7 #ebbcba #e0def4 #6e6a86 #eb6f92 #31748f #f6c177 #9ccfd8 #c4a7e7 #ebbcba #e0def4
+rose-pine  light #faf4ed #575279 #575279 #575279 #faf4ed     #dfdad9   #575279       #f2e9e1 #b4637a #286983 #ea9d34 #56949f #907aa9 #d7827e #575279 #9893a5 #b4637a #286983 #ea9d34 #56949f #907aa9 #d7827e #575279
+catppuccin dark  #1e1e2e #cdd6f4 #cdd6f4 #f5e0dc #1e1e2e     #585b70   #cdd6f4       #45475a #f38ba8 #a6e3a1 #f9e2af #89b4fa #f5c2e7 #94e2d5 #a6adc8 #585b70 #f37799 #89d88b #ebd391 #74a8fc #f2aede #6bd7ca #bac2de
+catppuccin light #eff1f5 #4c4f69 #4c4f69 #dc8a78 #eff1f5     #acb0be   #4c4f69       #5c5f77 #d20f39 #40a02b #df8e1d #1e66f5 #ea76cb #179299 #acb0be #6c6f85 #de293e #49af3d #eea02d #456eff #fe85d8 #2d9fa8 #bcc0cc
+tokyonight dark  #1a1b26 #c0caf5 #1abc9c #c0caf5 #1a1b26     #283457   #c0caf5       #15161e #f7768e #9ece6a #e0af68 #7aa2f7 #bb9af7 #7dcfff #a9b1d6 #414868 #f7768e #9ece6a #e0af68 #7aa2f7 #bb9af7 #7dcfff #c0caf5
+tokyonight light #e1e2e7 #3760bf #118c74 #3760bf #e1e2e7     #b7c1e3   #3760bf       #b4b5b9 #f52a65 #587539 #8c6c3e #2e7de9 #9854f1 #007197 #6172b0 #a1a6c5 #f52a65 #587539 #8c6c3e #2e7de9 #9854f1 #007197 #3760bf
+gruvbox    dark  #282828 #ebdbb2 #ebdbb2 #ebdbb2 #282828     #665c54   #ebdbb2       #282828 #cc241d #98971a #d79921 #458588 #b16286 #689d6a #a89984 #928374 #fb4934 #b8bb26 #fabd2f #83a598 #d3869b #8ec07c #ebdbb2
+gruvbox    light #fbf1c7 #3c3836 #3c3836 #3c3836 #fbf1c7     #3c3836   #fbf1c7       #fbf1c7 #cc241d #98971a #d79921 #458588 #b16286 #689d6a #7c6f64 #928374 #9d0006 #79740e #b57614 #076678 #8f3f71 #427b58 #3c3836
+everforest dark  #2d353b #d3c6aa #dbbc7f #e69875 #543a48     #543a48   #d3c6aa       #7a8478 #e67e80 #a7c080 #dbbc7f #7fbbb3 #d699b6 #83c092 #f2efdf #a6b0a0 #f85552 #8da101 #dfa000 #3a94c5 #df69ba #35a77c #fffbef
+everforest light #fdf6e3 #5c6a72 #dfa000 #f57d26 #eaedc8     #eaedc8   #5c6a72       #7a8478 #e67e80 #a7c080 #dbbc7f #7fbbb3 #d699b6 #83c092 #f2efdf #a6b0a0 #f85552 #8da101 #dfa000 #3a94c5 #df69ba #35a77c #fffbef
+kanagawa   dark  #1f1f28 #dcd7ba #dcd7ba #dcd7ba #1f1f28     #dcd7ba   #1f1f28       #090618 #c34043 #76946a #c0a36e #7e9cd8 #957fb8 #6a9589 #c8c093 #727169 #e82424 #98bb6c #e6c384 #7fb4ca #938aa9 #7aa89f #dcd7ba
+kanagawa   light #f2ecbc #545464 #545464 #43436c #f2ecbc     #545464   #f2ecbc       #1f1f28 #c84053 #6f894e #77713f #4d699b #b35b79 #597b75 #545464 #8a8980 #d7474b #6e915f #836f4a #6693bf #624c83 #5e857a #43436c

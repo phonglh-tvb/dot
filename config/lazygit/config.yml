@@ -1,7 +1,7 @@
 # Cấu hình lazygit. Tham chiếu đầy đủ: `lazygit -c` in ra toàn bộ cấu hình mặc định.
 # Chỉ ghi những khoá khác mặc định; biến LG_CONFIG_FILE trỏ lazygit vào file này (xem docs/git.md).
 gui:
-  # Bảng màu Rose Pine, cùng màu với tmux, Ghostty và Neovim để ba lớp trông như một
+  # Bảng màu Rose Pine, cùng màu với Ghostty và Neovim lúc mặc định. Cố định: không đổi theo scripts/theme.sh
   theme:
     activeBorderColor: ["#c4a7e7", bold]
     inactiveBorderColor: ["#403d52"]

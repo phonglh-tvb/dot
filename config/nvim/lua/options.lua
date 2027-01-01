@@ -97,6 +97,3 @@ opt.ttimeout = true
 opt.ttimeoutlen = 0
 opt.inccommand = "nosplit"
 opt.mouse = "a"
-if g.catppuccin_flavour == nil then
-  g.catppuccin_flavour = "frappe"
-end
