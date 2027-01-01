@@ -39,6 +39,7 @@ brew "stylua"
 brew "tlrc"
 brew "tmux"
 brew "tree"
+brew "utftex" # render-markdown.nvim: chuyển công thức LaTeX thành ký tự Unicode để vẽ trong buffer
 brew "yq"
 brew "zoxide"
 
