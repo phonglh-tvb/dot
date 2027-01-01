@@ -17,6 +17,10 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 - `config/.gitconfig` dùng tài khoản GitHub của công ty và bỏ khối `includeIf` danh tính riêng cho `~/workspace/personal/`; các chỗ nhắc `~/.gitconfig-personal` trong tài liệu và lời nhắc cuối `install.sh` bỏ theo. [#47]
 - Thanh trạng thái tmux dễ nhìn hơn sau lần đưa về mặc định: `[tên phiên]` và cửa sổ hiện tại tím đậm, cửa sổ khác mờ, ngày giờ phân tầng, viền pane đang chọn màu tím; bỏ các cờ `*` `-` `#` và khối trắng đảo màu. Vẫn không có mã hex hay Nerd Font, chỉ dùng tên màu ANSI nên theo được bảng màu sáng / tối của terminal. [#44]
 
+### Sửa
+
+- Everforest bản sáng dễ đọc hơn ở cả iTerm lẫn Neovim: chữ gần đen (`#232a2e`), màu cú pháp và màu ANSI hạ độ sáng để đạt tương phản 4 đến 4,5:1 (trước đó 2 đến 3:1; bộ iTerm có sẵn còn dùng nhầm bảng pastel của bản tối, chữ đậm thì vàng nhạt). Bản tối và các theme khác không đổi. [#48]
+
 ## 2026-12-31
 
 ### Đổi
@@ -204,6 +208,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 [#45]: https://github.com/phonglh-tvb/dot/pull/45
 [#46]: https://github.com/phonglh-tvb/dot/pull/46
 [#47]: https://github.com/phonglh-tvb/dot/pull/47
+[#48]: https://github.com/phonglh-tvb/dot/pull/48
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34
