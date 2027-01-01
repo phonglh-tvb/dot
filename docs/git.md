@@ -108,9 +108,15 @@ cấu hình mặc định để tra):
 |---|---|
 | `gui.theme.*` | Rose Pine cố định, cùng màu với Ghostty và Neovim lúc mặc định; không đổi theo lệnh `theme` ([docs/themes.md](themes.md)) |
 | `gui.nerdFontsVersion: "3"` | không khai báo thì lazygit không vẽ icon dù font đã là Nerd Font |
-| `git.diffRenderers` | diff đi qua `delta` như mọi lệnh git khác; `--{{colorScheme}}` thành `--dark` hay `--light` theo nền terminal, phần còn lại delta đọc từ mục `[delta]` của `~/.gitconfig` |
+| `git.diffRenderers` | mặc định diff đi qua `delta` như mọi lệnh git khác; `--{{colorScheme}}` thành `--dark` hay `--light` theo nền terminal, phần còn lại delta đọc từ mục `[delta]` của `~/.gitconfig`. Bấm `\|` để chuyển sang `difftastic` (xem bên dưới) |
 | `git.autoFetch: false` | không tự fetch mỗi phút; fetch tay bằng phím `f` |
 | `customCommands` | `<c-n>` ở bảng Files chạy `cz commit` để soạn commit theo Conventional Commits |
+
+**Đọc diff khi review.** `delta` (mặc định) tô màu đầu ra của git, hợp để đọc thay đổi hằng ngày. Bấm `|` ở
+lazygit để đổi sang `difftastic` (`difft`): nó so sánh theo cú pháp nên bỏ được nhiễu do đổi thụt lề, xuống
+dòng hay di chuyển code, chỉ hiện phần logic thật sự đổi, hợp khi review refactor. Bấm `|` lần nữa để quay
+lại delta. Stage từng dòng (`Enter` ở bảng Files) luôn dùng diff thường của git, nên không phụ thuộc renderer.
+Ngoài lazygit, `git -c diff.external=difft diff` cho kết quả tương tự.
 
 **Đường dẫn cấu hình không theo XDG.** Trên macOS lazygit đọc `~/Library/Application Support/lazygit`,
 chỉ trên Linux mới là `~/.config/lazygit`. Vì vậy `config/fish/conf.d/lazygit.fish` và `config/.zshenv`

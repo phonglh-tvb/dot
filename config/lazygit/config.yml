@@ -17,8 +17,14 @@ git:
   # Diff đi qua delta như mọi lệnh git khác (core.pager trong config/.gitconfig).
   # {{colorScheme}} thành --dark hoặc --light theo nền terminal; các tuỳ chọn còn lại
   # (line-numbers, syntax theme) delta tự đọc từ mục [delta] của ~/.gitconfig.
+  # Bấm | để chuyển renderer. Cái đầu là mặc định.
   diffRenderers:
     - command: delta --{{colorScheme}} --paging=never
+    # difftastic so sánh theo cú pháp: bỏ nhiễu do đổi thụt lề, xuống dòng, di chuyển code, nên hợp
+    # review refactor. extDiff thay hẳn bộ tạo diff của git, khác delta chỉ tô màu đầu ra của git.
+    - type: extDiff
+      name: difftastic
+      command: difft --color=always --background={{colorScheme}} --context={{diffContext}}
   # Không tự fetch mỗi phút: repo công việc dùng gh làm credential helper, fetch nền
   # làm chậm và che mất lúc nào thật sự cần mạng. Fetch tay bằng phím f.
   autoFetch: false

@@ -8,6 +8,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
 ### Thêm
 
+- lazygit có thêm `difftastic` làm renderer diff thứ hai: bấm `|` để chuyển giữa `delta` (mặc định, vẫn như cũ) và `difftastic`, so sánh theo cú pháp nên bỏ được nhiễu do đổi thụt lề, xuống dòng, di chuyển code, hợp khi review refactor. Gói `difftastic` thêm vào `Brewfile`; stage từng dòng không đổi. Cách dùng ở [docs/git.md](docs/git.md). [#49]
 - Lệnh `theme` (`scripts/theme.sh`) đổi iTerm và Neovim cùng lúc sang một trong sáu theme (Rose Pine, Catppuccin, Tokyo Night, Gruvbox, Everforest, Kanagawa), cùng sáng, cùng tối hoặc theo hệ thống. Neovim đang mở tự đổi theo, iTerm qua profile động `dot-theme` kế thừa `Default` nên font và phím giữ nguyên. Chưa chọn gì thì vẫn là Rose Pine theo hệ thống. Cách dùng ở [docs/themes.md](docs/themes.md), thiết kế ở [spec 0004](docs/specs/0004-themes.md). [#46]
 - `scripts/bookmarks.sh` quản lý bookmark kỹ thuật bằng một file Markdown ngoài repo (mặc định `~/.config/bookmarks/bookmarks.md`): `add` vào đúng thư mục, `list` (lọc theo thư mục / từ khoá), `export` HTML để backup hoặc nhập vào trình duyệt, `sync` gộp từ file `.md` / `.html` / URL, `dedupe` bỏ URL trùng. Cách dùng ở [docs/bookmarks.md](docs/bookmarks.md), thiết kế ở [spec 0003](docs/specs/0003-bookmarks.md). [#45]
 
@@ -211,6 +212,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 [#46]: https://github.com/phonglh-tvb/dot/pull/46
 [#47]: https://github.com/phonglh-tvb/dot/pull/47
 [#48]: https://github.com/phonglh-tvb/dot/pull/48
+[#49]: https://github.com/phonglh-tvb/dot/pull/49
 [#50]: https://github.com/phonglh-tvb/dot/pull/50
 [#51]: https://github.com/phonglh-tvb/dot/pull/51
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
