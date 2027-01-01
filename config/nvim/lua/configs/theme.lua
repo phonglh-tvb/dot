@@ -9,6 +9,25 @@
 local state_file = vim.env.THEME_STATE
   or ((vim.env.XDG_STATE_HOME or (vim.env.HOME .. "/.local/state")) .. "/dot/theme")
 
+-- Everforest bản sáng mặc định khó đọc: chữ #5c6a72 chỉ 5,2:1 trên nền #fdf6e3, comment 2,6:1, màu cú pháp 2 đến 3:1.
+-- Chữ gần đen, xám đọc được, các màu giữ sắc độ nhưng hạ độ sáng tới 4,5:1. Phải trùng với hàng everforest light của
+-- scripts/theme-palettes.tsv (c1 đến c6 là red, green, yellow, blue, purple, aqua) để editor và terminal cùng màu.
+-- Mỗi màu là { hex, mã xterm-256 }, đúng kiểu plugin đòi.
+-- stylua: ignore
+local everforest_light = {
+  fg     = { "#232a2e", "235" },
+  grey0  = { "#85937d", "102" }, -- số dòng
+  grey1  = { "#677465", "242" }, -- comment
+  grey2  = { "#566155", "240" },
+  red    = { "#e20d09", "160" },
+  orange = { "#b95309", "130" },
+  yellow = { "#926900", "94" },
+  green  = { "#697801", "64" },
+  aqua   = { "#287e5e", "29" },
+  blue   = { "#2f78a0", "31" },
+  purple = { "#c92b97", "162" },
+}
+
 -- setup chỉ chạy một lần cho mỗi theme; theme không có setup thì dùng mặc định của plugin (đã theo 'background')
 local themes = {
   ["rose-pine"] = {
@@ -30,6 +49,27 @@ local themes = {
   everforest = {
     setup = function()
       vim.g.everforest_background = "medium"
+      -- ColorSchemePre chạy cả lúc Neovim tự nạp lại theme khi 'background' đổi (auto dò ra terminal sáng), nên bản sáng
+      -- luôn nhận bảng override còn bản tối thì không
+      local group = vim.api.nvim_create_augroup("theme-everforest", { clear = true })
+      vim.api.nvim_create_autocmd("ColorSchemePre", {
+        group = group,
+        pattern = "everforest",
+        callback = function()
+          vim.g.everforest_colors_override = vim.o.background == "light" and everforest_light or nil
+        end,
+      })
+      -- Số dòng dùng màu nền bg5 (1,7:1) chứ không dùng bảng xám, mà bg5 còn làm nền ở nơi khác nên không override được
+      vim.api.nvim_create_autocmd("ColorScheme", {
+        group = group,
+        pattern = "everforest",
+        callback = function()
+          if vim.o.background == "light" then
+            local hl = vim.api.nvim_get_hl(0, { name = "LineNr", link = false })
+            vim.api.nvim_set_hl(0, "LineNr", vim.tbl_extend("force", hl, { fg = everforest_light.grey0[1] }))
+          end
+        end,
+      })
     end,
   },
   kanagawa = {}, -- mặc định đã là wave (tối) và lotus (sáng)
