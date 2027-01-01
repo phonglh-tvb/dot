@@ -2,7 +2,7 @@
 
 - **Trạng thái:** đã làm
 - **Ngày:** 2027-01-01
-- **PR:** #
+- **PR:** #46
 - **Liên quan:** [scripts/theme.sh](../../scripts/theme.sh), [scripts/theme-palettes.tsv](../../scripts/theme-palettes.tsv), [config/nvim/lua/configs/theme.lua](../../config/nvim/lua/configs/theme.lua), [docs/themes.md](../themes.md), [spec 0002](0002-nvim-drop-nvchad.md)
 
 ## Bối cảnh
