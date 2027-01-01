@@ -1,5 +1,5 @@
 [tools]
-dotnet = "latest"
+dotnet = "10"
 # C# trong Neovim: roslyn.nvim cần roslyn-language-server >= 5.12.0-1.26453.19 (Mason còn bản cũ hơn),
 # netcoredbg cần bản có osx-arm64 (Mason chỉ có bản x86_64); dotnet-aspnet-codegenerator là engine của :Scaffold
 "dotnet:dotnet-aspnet-codegenerator" = "latest"

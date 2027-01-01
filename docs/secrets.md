@@ -30,7 +30,7 @@ Hiện `commit.gpgsign = true` ký bằng `~/.ssh/id_ed25519` trên đĩa. Chuy�
 
 1. Import khoá vào 1Password (hoặc tạo khoá mới), Settings > Developer > *Use the SSH agent*.
 2. Copy đúng đoạn cấu hình mà app hiển thị vào `~/.ssh/config` (dòng `IdentityAgent ...`).
-3. Trong `~/.gitconfig-personal` hoặc `config/.gitconfig` đổi:
+3. Trong `config/.gitconfig` đổi:
    ```
    [user]
        signingKey = ssh-ed25519 AAAA...        # khoá công khai, copy từ 1Password

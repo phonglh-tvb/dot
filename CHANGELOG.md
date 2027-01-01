@@ -13,6 +13,8 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 
 ### Đổi
 
+- `dotnet` trong mise ghim ở `10` thay vì `latest`, để `mise upgrade` không tự nhảy sang major mới và làm hỏng công cụ C# đi kèm. [#47]
+- `config/.gitconfig` dùng tài khoản GitHub của công ty và bỏ khối `includeIf` danh tính riêng cho `~/workspace/personal/`; các chỗ nhắc `~/.gitconfig-personal` trong tài liệu và lời nhắc cuối `install.sh` bỏ theo. [#47]
 - Thanh trạng thái tmux dễ nhìn hơn sau lần đưa về mặc định: `[tên phiên]` và cửa sổ hiện tại tím đậm, cửa sổ khác mờ, ngày giờ phân tầng, viền pane đang chọn màu tím; bỏ các cờ `*` `-` `#` và khối trắng đảo màu. Vẫn không có mã hex hay Nerd Font, chỉ dùng tên màu ANSI nên theo được bảng màu sáng / tối của terminal. [#44]
 
 ## 2026-12-31
@@ -201,6 +203,7 @@ Cách ghi một dòng mới: mục Commit và PR trong [AGENTS.md](AGENTS.md).
 [#44]: https://github.com/phonglh-tvb/dot/pull/44
 [#45]: https://github.com/phonglh-tvb/dot/pull/45
 [#46]: https://github.com/phonglh-tvb/dot/pull/46
+[#47]: https://github.com/phonglh-tvb/dot/pull/47
 [#36]: https://github.com/phonglh-tvb/dot/pull/36
 [#35]: https://github.com/phonglh-tvb/dot/pull/35
 [#34]: https://github.com/phonglh-tvb/dot/pull/34

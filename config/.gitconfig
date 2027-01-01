@@ -49,7 +49,7 @@
     default = current
 
 [github]
-    user = phnglh
+    user = phonglh-tvb
 
 [init]
     defaultBranch = master
@@ -77,9 +77,6 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !gh auth git-credential
-
-[includeIf "gitdir:~/workspace/personal/"]
-    path = ~/.gitconfig-personal
 
 [include]
 path = ~/.gitalias

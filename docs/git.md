@@ -8,9 +8,8 @@ Cấu hình git của repo này nằm ở ba file, link vào `~` bằng [scripts
 | `config/.gitalias` | `~/.gitalias` | chỉ `[alias]`, tách riêng cho dễ đọc (bảng bên dưới) |
 | `config/.gitignore_global` | `~/.gitignore_global` | thứ không bao giờ muốn commit ở bất kỳ repo nào |
 
-Hai file **không** nằm trong repo vì chứa thông tin riêng:
+Một file **không** nằm trong repo vì chứa thông tin riêng:
 
-- `~/.gitconfig-personal` — danh tính cho `~/workspace/personal/`, được `[includeIf "gitdir:~/workspace/personal/"]` nạp.
 - `~/.ssh/allowed_signers` — khoá công khai dùng để xác minh commit đã ký. Xem [secrets.md](secrets.md).
 
 ## Alias
